@@ -1,0 +1,901 @@
+document,pdf_bytes,pages,algorithm,configuration,backend,iteration,signature_bytes,public_key_bytes,public_key_encoding,sign_ns,verify_ns,status
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,1,256,294,DER SubjectPublicKeyInfo,360700,48300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,2,256,294,DER SubjectPublicKeyInfo,359900,43700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,3,256,294,DER SubjectPublicKeyInfo,298300,30600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,4,256,294,DER SubjectPublicKeyInfo,251800,27300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,5,256,294,DER SubjectPublicKeyInfo,248700,26900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,6,256,294,DER SubjectPublicKeyInfo,247600,26600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,7,256,294,DER SubjectPublicKeyInfo,248300,25700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,8,256,294,DER SubjectPublicKeyInfo,248000,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,9,256,294,DER SubjectPublicKeyInfo,247700,26100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,10,256,294,DER SubjectPublicKeyInfo,246900,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,11,256,294,DER SubjectPublicKeyInfo,248100,25700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,12,256,294,DER SubjectPublicKeyInfo,247400,25400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,13,256,294,DER SubjectPublicKeyInfo,248700,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,14,256,294,DER SubjectPublicKeyInfo,247400,25300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,15,256,294,DER SubjectPublicKeyInfo,248200,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,16,256,294,DER SubjectPublicKeyInfo,246600,26100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,17,256,294,DER SubjectPublicKeyInfo,247400,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,18,256,294,DER SubjectPublicKeyInfo,246600,25700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,19,256,294,DER SubjectPublicKeyInfo,246800,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,20,256,294,DER SubjectPublicKeyInfo,249000,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,21,256,294,DER SubjectPublicKeyInfo,246600,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,22,256,294,DER SubjectPublicKeyInfo,247200,25700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,23,256,294,DER SubjectPublicKeyInfo,247200,25400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,24,256,294,DER SubjectPublicKeyInfo,248300,25700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,25,256,294,DER SubjectPublicKeyInfo,246500,25300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,26,256,294,DER SubjectPublicKeyInfo,246400,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,27,256,294,DER SubjectPublicKeyInfo,246600,26100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,28,256,294,DER SubjectPublicKeyInfo,597600,26300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,29,256,294,DER SubjectPublicKeyInfo,247500,25500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,30,256,294,DER SubjectPublicKeyInfo,247000,25400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,31,256,294,DER SubjectPublicKeyInfo,247500,25800,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,32,256,294,DER SubjectPublicKeyInfo,246700,27000,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,33,256,294,DER SubjectPublicKeyInfo,246700,25500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,34,256,294,DER SubjectPublicKeyInfo,247000,25500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,35,256,294,DER SubjectPublicKeyInfo,267300,27400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,36,256,294,DER SubjectPublicKeyInfo,251900,26200,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,37,256,294,DER SubjectPublicKeyInfo,247300,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,38,256,294,DER SubjectPublicKeyInfo,246400,26000,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,39,256,294,DER SubjectPublicKeyInfo,246800,25800,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,40,256,294,DER SubjectPublicKeyInfo,246700,25500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,41,256,294,DER SubjectPublicKeyInfo,246500,25200,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,42,256,294,DER SubjectPublicKeyInfo,248000,25500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,43,256,294,DER SubjectPublicKeyInfo,247300,25300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,44,256,294,DER SubjectPublicKeyInfo,248100,25400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,45,256,294,DER SubjectPublicKeyInfo,246700,25400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,46,256,294,DER SubjectPublicKeyInfo,247000,25800,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,47,256,294,DER SubjectPublicKeyInfo,246300,25300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,48,256,294,DER SubjectPublicKeyInfo,246700,25600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,49,256,294,DER SubjectPublicKeyInfo,246800,26000,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,50,256,294,DER SubjectPublicKeyInfo,246300,25900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,51,256,294,DER SubjectPublicKeyInfo,246800,25500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,52,256,294,DER SubjectPublicKeyInfo,248900,25500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,53,256,294,DER SubjectPublicKeyInfo,246700,26300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,54,256,294,DER SubjectPublicKeyInfo,314500,53800,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,55,256,294,DER SubjectPublicKeyInfo,373700,54100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,56,256,294,DER SubjectPublicKeyInfo,394100,50600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,57,256,294,DER SubjectPublicKeyInfo,403800,47800,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,58,256,294,DER SubjectPublicKeyInfo,406000,46900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,59,256,294,DER SubjectPublicKeyInfo,367400,46800,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,60,256,294,DER SubjectPublicKeyInfo,932300,52200,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,61,256,294,DER SubjectPublicKeyInfo,369400,46300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,62,256,294,DER SubjectPublicKeyInfo,368200,45900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,63,256,294,DER SubjectPublicKeyInfo,368100,46100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,64,256,294,DER SubjectPublicKeyInfo,368400,45100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,65,256,294,DER SubjectPublicKeyInfo,366800,45900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,66,256,294,DER SubjectPublicKeyInfo,367000,45200,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,67,256,294,DER SubjectPublicKeyInfo,368600,45100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,68,256,294,DER SubjectPublicKeyInfo,367900,46500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,69,256,294,DER SubjectPublicKeyInfo,366000,44600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,70,256,294,DER SubjectPublicKeyInfo,367500,44500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,71,256,294,DER SubjectPublicKeyInfo,368600,45100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,72,256,294,DER SubjectPublicKeyInfo,373700,46400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,73,256,294,DER SubjectPublicKeyInfo,366400,43900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,74,256,294,DER SubjectPublicKeyInfo,366100,44300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,75,256,294,DER SubjectPublicKeyInfo,366200,45100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,76,256,294,DER SubjectPublicKeyInfo,384600,46500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,77,256,294,DER SubjectPublicKeyInfo,366700,44100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,78,256,294,DER SubjectPublicKeyInfo,366900,43300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,79,256,294,DER SubjectPublicKeyInfo,367600,43700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,80,256,294,DER SubjectPublicKeyInfo,365700,43900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,81,256,294,DER SubjectPublicKeyInfo,366100,44500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,82,256,294,DER SubjectPublicKeyInfo,364500,44700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,83,256,294,DER SubjectPublicKeyInfo,367300,44700,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,84,256,294,DER SubjectPublicKeyInfo,366900,43400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,85,256,294,DER SubjectPublicKeyInfo,365600,44300,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,86,256,294,DER SubjectPublicKeyInfo,366900,45000,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,87,256,294,DER SubjectPublicKeyInfo,368800,44200,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,88,256,294,DER SubjectPublicKeyInfo,366400,44600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,89,256,294,DER SubjectPublicKeyInfo,368100,43600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,90,256,294,DER SubjectPublicKeyInfo,367600,44600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,91,256,294,DER SubjectPublicKeyInfo,344300,40800,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,92,256,294,DER SubjectPublicKeyInfo,835000,42800,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,93,256,294,DER SubjectPublicKeyInfo,335800,40900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,94,256,294,DER SubjectPublicKeyInfo,338100,41500,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,95,256,294,DER SubjectPublicKeyInfo,334900,40200,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,96,256,294,DER SubjectPublicKeyInfo,335300,40600,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,97,256,294,DER SubjectPublicKeyInfo,335400,41400,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,98,256,294,DER SubjectPublicKeyInfo,335900,40900,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,99,256,294,DER SubjectPublicKeyInfo,335600,41100,ok
+small,780,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,100,256,294,DER SubjectPublicKeyInfo,334900,40100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,1,256,294,DER SubjectPublicKeyInfo,1773500,1221400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,2,256,294,DER SubjectPublicKeyInfo,1508600,1221800,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,3,256,294,DER SubjectPublicKeyInfo,1448700,1215100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,4,256,294,DER SubjectPublicKeyInfo,1442700,1206500,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,5,256,294,DER SubjectPublicKeyInfo,1478900,1209300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,6,256,294,DER SubjectPublicKeyInfo,1437900,1206100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,7,256,294,DER SubjectPublicKeyInfo,1448700,1214300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,8,256,294,DER SubjectPublicKeyInfo,1456500,1214100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,9,256,294,DER SubjectPublicKeyInfo,1450500,1213300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,10,256,294,DER SubjectPublicKeyInfo,1429300,1208700,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,11,256,294,DER SubjectPublicKeyInfo,1539900,1210000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,12,256,294,DER SubjectPublicKeyInfo,1432500,1206000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,13,256,294,DER SubjectPublicKeyInfo,1438800,1205700,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,14,256,294,DER SubjectPublicKeyInfo,1442700,1235800,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,15,256,294,DER SubjectPublicKeyInfo,1440800,1219400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,16,256,294,DER SubjectPublicKeyInfo,1454000,1206200,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,17,256,294,DER SubjectPublicKeyInfo,1429300,1205800,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,18,256,294,DER SubjectPublicKeyInfo,1439800,1214300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,19,256,294,DER SubjectPublicKeyInfo,1793100,1206600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,20,256,294,DER SubjectPublicKeyInfo,1443200,1529600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,21,256,294,DER SubjectPublicKeyInfo,1948000,1608300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,22,256,294,DER SubjectPublicKeyInfo,1901700,1571100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,23,256,294,DER SubjectPublicKeyInfo,1937600,1592500,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,24,256,294,DER SubjectPublicKeyInfo,1908900,1596300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,25,256,294,DER SubjectPublicKeyInfo,1905000,1579900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,26,256,294,DER SubjectPublicKeyInfo,1903200,1606400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,27,256,294,DER SubjectPublicKeyInfo,1900600,1443200,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,28,256,294,DER SubjectPublicKeyInfo,1448300,1209000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,29,256,294,DER SubjectPublicKeyInfo,1436800,1207000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,30,256,294,DER SubjectPublicKeyInfo,1431500,1205600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,31,256,294,DER SubjectPublicKeyInfo,1478100,1226300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,32,256,294,DER SubjectPublicKeyInfo,1432700,1206800,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,33,256,294,DER SubjectPublicKeyInfo,1433600,1205600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,34,256,294,DER SubjectPublicKeyInfo,1431900,1205900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,35,256,294,DER SubjectPublicKeyInfo,1428600,1205400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,36,256,294,DER SubjectPublicKeyInfo,1453300,1217400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,37,256,294,DER SubjectPublicKeyInfo,1506300,1248600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,38,256,294,DER SubjectPublicKeyInfo,1437700,1206100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,39,256,294,DER SubjectPublicKeyInfo,1444300,1206200,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,40,256,294,DER SubjectPublicKeyInfo,1453200,1215900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,41,256,294,DER SubjectPublicKeyInfo,1430100,1215600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,42,256,294,DER SubjectPublicKeyInfo,1435900,1207000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,43,256,294,DER SubjectPublicKeyInfo,1430200,1213100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,44,256,294,DER SubjectPublicKeyInfo,1435200,1211000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,45,256,294,DER SubjectPublicKeyInfo,1438800,1205700,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,46,256,294,DER SubjectPublicKeyInfo,1509800,1207000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,47,256,294,DER SubjectPublicKeyInfo,1447400,1207000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,48,256,294,DER SubjectPublicKeyInfo,1432300,1205700,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,49,256,294,DER SubjectPublicKeyInfo,1438700,1222700,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,50,256,294,DER SubjectPublicKeyInfo,1468600,1213900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,51,256,294,DER SubjectPublicKeyInfo,1770900,1206900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,52,256,294,DER SubjectPublicKeyInfo,1433300,1205700,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,53,256,294,DER SubjectPublicKeyInfo,1427800,1205100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,54,256,294,DER SubjectPublicKeyInfo,1428200,1209500,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,55,256,294,DER SubjectPublicKeyInfo,1438800,1356500,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,56,256,294,DER SubjectPublicKeyInfo,1792900,1633600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,57,256,294,DER SubjectPublicKeyInfo,1986400,1588400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,58,256,294,DER SubjectPublicKeyInfo,1959900,1485900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,59,256,294,DER SubjectPublicKeyInfo,1823100,1456900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,60,256,294,DER SubjectPublicKeyInfo,1738800,1443300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,61,256,294,DER SubjectPublicKeyInfo,1768200,1451900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,62,256,294,DER SubjectPublicKeyInfo,1728100,1537000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,63,256,294,DER SubjectPublicKeyInfo,1957100,1475000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,64,256,294,DER SubjectPublicKeyInfo,1782500,1476900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,65,256,294,DER SubjectPublicKeyInfo,1821800,1474600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,66,256,294,DER SubjectPublicKeyInfo,1491700,1215700,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,67,256,294,DER SubjectPublicKeyInfo,1429900,1210300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,68,256,294,DER SubjectPublicKeyInfo,1455700,1206300,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,69,256,294,DER SubjectPublicKeyInfo,1438500,1206000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,70,256,294,DER SubjectPublicKeyInfo,1434900,1205200,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,71,256,294,DER SubjectPublicKeyInfo,1436900,1279400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,72,256,294,DER SubjectPublicKeyInfo,1443600,1216000,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,73,256,294,DER SubjectPublicKeyInfo,1441200,1206600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,74,256,294,DER SubjectPublicKeyInfo,1430700,1205900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,75,256,294,DER SubjectPublicKeyInfo,1481200,1230400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,76,256,294,DER SubjectPublicKeyInfo,1437100,1205900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,77,256,294,DER SubjectPublicKeyInfo,1427600,1206600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,78,256,294,DER SubjectPublicKeyInfo,1436000,1206400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,79,256,294,DER SubjectPublicKeyInfo,1437700,1213400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,80,256,294,DER SubjectPublicKeyInfo,1436200,1356100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,81,256,294,DER SubjectPublicKeyInfo,1442500,1236400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,82,256,294,DER SubjectPublicKeyInfo,1438700,1219200,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,83,256,294,DER SubjectPublicKeyInfo,1813000,1214100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,84,256,294,DER SubjectPublicKeyInfo,1442400,1210600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,85,256,294,DER SubjectPublicKeyInfo,1437300,1216600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,86,256,294,DER SubjectPublicKeyInfo,1474800,1206400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,87,256,294,DER SubjectPublicKeyInfo,1438300,1213500,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,88,256,294,DER SubjectPublicKeyInfo,1449300,1206200,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,89,256,294,DER SubjectPublicKeyInfo,1428700,1214100,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,90,256,294,DER SubjectPublicKeyInfo,1787800,1638500,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,91,256,294,DER SubjectPublicKeyInfo,1904100,1468200,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,92,256,294,DER SubjectPublicKeyInfo,1741600,1492200,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,93,256,294,DER SubjectPublicKeyInfo,1436800,1206800,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,94,256,294,DER SubjectPublicKeyInfo,1430300,1206500,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,95,256,294,DER SubjectPublicKeyInfo,1438900,1213900,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,96,256,294,DER SubjectPublicKeyInfo,1439400,1205400,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,97,256,294,DER SubjectPublicKeyInfo,1428000,1205500,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,98,256,294,DER SubjectPublicKeyInfo,1432400,1431700,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,99,256,294,DER SubjectPublicKeyInfo,1927600,1583600,ok
+medium,2097152,8,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,100,256,294,DER SubjectPublicKeyInfo,1949900,1581800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,1,256,294,DER SubjectPublicKeyInfo,7053100,6059700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,2,256,294,DER SubjectPublicKeyInfo,6235600,6051000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,3,256,294,DER SubjectPublicKeyInfo,6259700,6015800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,4,256,294,DER SubjectPublicKeyInfo,6250900,6008600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,5,256,294,DER SubjectPublicKeyInfo,8162900,6405200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,6,256,294,DER SubjectPublicKeyInfo,6221500,6095700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,7,256,294,DER SubjectPublicKeyInfo,6240900,6010600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,8,256,294,DER SubjectPublicKeyInfo,6205900,6478100,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,9,256,294,DER SubjectPublicKeyInfo,8324500,7597800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,10,256,294,DER SubjectPublicKeyInfo,6536200,6082600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,11,256,294,DER SubjectPublicKeyInfo,6326900,6008700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,12,256,294,DER SubjectPublicKeyInfo,6262700,6260700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,13,256,294,DER SubjectPublicKeyInfo,6319500,6069500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,14,256,294,DER SubjectPublicKeyInfo,6204300,6056100,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,15,256,294,DER SubjectPublicKeyInfo,6259200,6058200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,16,256,294,DER SubjectPublicKeyInfo,6243300,7239500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,17,256,294,DER SubjectPublicKeyInfo,7084900,6038100,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,18,256,294,DER SubjectPublicKeyInfo,6450200,7231200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,19,256,294,DER SubjectPublicKeyInfo,7570500,7333900,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,20,256,294,DER SubjectPublicKeyInfo,8230800,6721800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,21,256,294,DER SubjectPublicKeyInfo,6239600,6098300,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,22,256,294,DER SubjectPublicKeyInfo,8075500,6408000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,23,256,294,DER SubjectPublicKeyInfo,6269000,6406600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,24,256,294,DER SubjectPublicKeyInfo,8234400,7744400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,25,256,294,DER SubjectPublicKeyInfo,8164300,7796500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,26,256,294,DER SubjectPublicKeyInfo,6392500,5970400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,27,256,294,DER SubjectPublicKeyInfo,6332200,6011400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,28,256,294,DER SubjectPublicKeyInfo,6262700,5970300,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,29,256,294,DER SubjectPublicKeyInfo,6345900,6001700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,30,256,294,DER SubjectPublicKeyInfo,6325100,6018300,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,31,256,294,DER SubjectPublicKeyInfo,6719800,7777200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,32,256,294,DER SubjectPublicKeyInfo,8091400,6426700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,33,256,294,DER SubjectPublicKeyInfo,6268200,6102100,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,34,256,294,DER SubjectPublicKeyInfo,6240500,6004800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,35,256,294,DER SubjectPublicKeyInfo,6441600,6063700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,36,256,294,DER SubjectPublicKeyInfo,6280000,6008700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,37,256,294,DER SubjectPublicKeyInfo,6956000,6061500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,38,256,294,DER SubjectPublicKeyInfo,6215100,6013700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,39,256,294,DER SubjectPublicKeyInfo,8486900,6249300,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,40,256,294,DER SubjectPublicKeyInfo,6238700,6313000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,41,256,294,DER SubjectPublicKeyInfo,6254200,6076300,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,42,256,294,DER SubjectPublicKeyInfo,6551200,6088600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,43,256,294,DER SubjectPublicKeyInfo,6244800,6039000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,44,256,294,DER SubjectPublicKeyInfo,6212900,6481500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,45,256,294,DER SubjectPublicKeyInfo,7492700,6163600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,46,256,294,DER SubjectPublicKeyInfo,6962800,6094600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,47,256,294,DER SubjectPublicKeyInfo,6803000,7226000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,48,256,294,DER SubjectPublicKeyInfo,6724800,6006600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,49,256,294,DER SubjectPublicKeyInfo,6320100,6086400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,50,256,294,DER SubjectPublicKeyInfo,6241700,6054800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,51,256,294,DER SubjectPublicKeyInfo,6219900,5966600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,52,256,294,DER SubjectPublicKeyInfo,6189100,6815700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,53,256,294,DER SubjectPublicKeyInfo,6332500,5975400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,54,256,294,DER SubjectPublicKeyInfo,6207500,7633700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,55,256,294,DER SubjectPublicKeyInfo,6467300,5997200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,56,256,294,DER SubjectPublicKeyInfo,6472000,6068400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,57,256,294,DER SubjectPublicKeyInfo,6273500,5978600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,58,256,294,DER SubjectPublicKeyInfo,6249400,6051400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,59,256,294,DER SubjectPublicKeyInfo,6257800,6042500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,60,256,294,DER SubjectPublicKeyInfo,6512400,6102900,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,61,256,294,DER SubjectPublicKeyInfo,6323300,5961400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,62,256,294,DER SubjectPublicKeyInfo,6208000,6106200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,63,256,294,DER SubjectPublicKeyInfo,6313200,5965700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,64,256,294,DER SubjectPublicKeyInfo,6395800,6026800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,65,256,294,DER SubjectPublicKeyInfo,6314800,6019700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,66,256,294,DER SubjectPublicKeyInfo,6255800,6151600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,67,256,294,DER SubjectPublicKeyInfo,6333500,5972700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,68,256,294,DER SubjectPublicKeyInfo,6320300,6082600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,69,256,294,DER SubjectPublicKeyInfo,6269500,6007700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,70,256,294,DER SubjectPublicKeyInfo,6231500,7745800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,71,256,294,DER SubjectPublicKeyInfo,8143400,7748300,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,72,256,294,DER SubjectPublicKeyInfo,8394000,6897300,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,73,256,294,DER SubjectPublicKeyInfo,6206400,6063200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,74,256,294,DER SubjectPublicKeyInfo,7682800,6000500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,75,256,294,DER SubjectPublicKeyInfo,6269100,6701400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,76,256,294,DER SubjectPublicKeyInfo,6311800,6043100,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,77,256,294,DER SubjectPublicKeyInfo,6260500,6418400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,78,256,294,DER SubjectPublicKeyInfo,6584800,6050400,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,79,256,294,DER SubjectPublicKeyInfo,6208800,6254200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,80,256,294,DER SubjectPublicKeyInfo,6258700,6028300,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,81,256,294,DER SubjectPublicKeyInfo,6212400,6029900,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,82,256,294,DER SubjectPublicKeyInfo,6255300,6040000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,83,256,294,DER SubjectPublicKeyInfo,6211400,7048600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,84,256,294,DER SubjectPublicKeyInfo,7666600,6047600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,85,256,294,DER SubjectPublicKeyInfo,6207800,6086200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,86,256,294,DER SubjectPublicKeyInfo,6254500,6044800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,87,256,294,DER SubjectPublicKeyInfo,6216500,7471500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,88,256,294,DER SubjectPublicKeyInfo,7178400,6057800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,89,256,294,DER SubjectPublicKeyInfo,6250700,6722600,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,90,256,294,DER SubjectPublicKeyInfo,6897100,5979000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,91,256,294,DER SubjectPublicKeyInfo,6679200,7854900,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,92,256,294,DER SubjectPublicKeyInfo,8120800,7753000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,93,256,294,DER SubjectPublicKeyInfo,7843600,6392000,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,94,256,294,DER SubjectPublicKeyInfo,6267300,6317700,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,95,256,294,DER SubjectPublicKeyInfo,6288700,6063800,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,96,256,294,DER SubjectPublicKeyInfo,6223500,6012100,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,97,256,294,DER SubjectPublicKeyInfo,6279000,6067100,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,98,256,294,DER SubjectPublicKeyInfo,6243600,6328200,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,99,256,294,DER SubjectPublicKeyInfo,6369300,6065500,ok
+near-limit,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,100,256,294,DER SubjectPublicKeyInfo,6237100,6270000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,1,2420,1334,DER SubjectPublicKeyInfo,561500,183300,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,2,2420,1334,DER SubjectPublicKeyInfo,1396100,178200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,3,2420,1334,DER SubjectPublicKeyInfo,834900,196100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,4,2420,1334,DER SubjectPublicKeyInfo,374900,182000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,5,2420,1334,DER SubjectPublicKeyInfo,817100,178100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,6,2420,1334,DER SubjectPublicKeyInfo,339900,185100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,7,2420,1334,DER SubjectPublicKeyInfo,359700,155200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,8,2420,1334,DER SubjectPublicKeyInfo,409200,108500,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,9,2420,1334,DER SubjectPublicKeyInfo,307900,107800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,10,2420,1334,DER SubjectPublicKeyInfo,700800,108600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,11,2420,1334,DER SubjectPublicKeyInfo,210000,107200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,12,2420,1334,DER SubjectPublicKeyInfo,402700,107500,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,13,2420,1334,DER SubjectPublicKeyInfo,209300,107100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,14,2420,1334,DER SubjectPublicKeyInfo,402200,106300,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,15,2420,1334,DER SubjectPublicKeyInfo,788800,107900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,16,2420,1334,DER SubjectPublicKeyInfo,692500,106700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,17,2420,1334,DER SubjectPublicKeyInfo,692000,106400,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,18,2420,1334,DER SubjectPublicKeyInfo,402700,106800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,19,2420,1334,DER SubjectPublicKeyInfo,208900,107600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,20,2420,1334,DER SubjectPublicKeyInfo,305100,106700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,21,2420,1334,DER SubjectPublicKeyInfo,208900,106900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,22,2420,1334,DER SubjectPublicKeyInfo,1274800,107300,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,23,2420,1334,DER SubjectPublicKeyInfo,1634000,182900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,24,2420,1334,DER SubjectPublicKeyInfo,807000,199900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,25,2420,1334,DER SubjectPublicKeyInfo,799600,175900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,26,2420,1334,DER SubjectPublicKeyInfo,2024600,176200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,27,2420,1334,DER SubjectPublicKeyInfo,488800,174000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,28,2420,1334,DER SubjectPublicKeyInfo,794400,173000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,29,2420,1334,DER SubjectPublicKeyInfo,651500,190600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,30,2420,1334,DER SubjectPublicKeyInfo,2816200,174800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,31,2420,1334,DER SubjectPublicKeyInfo,796500,174700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,32,2420,1334,DER SubjectPublicKeyInfo,1406800,175600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,33,2420,1334,DER SubjectPublicKeyInfo,489200,174700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,34,2420,1334,DER SubjectPublicKeyInfo,488400,173400,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,35,2420,1334,DER SubjectPublicKeyInfo,811200,173100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,36,2420,1334,DER SubjectPublicKeyInfo,334900,174300,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,37,2420,1334,DER SubjectPublicKeyInfo,488600,173900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,38,2420,1334,DER SubjectPublicKeyInfo,336100,172400,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,39,2420,1334,DER SubjectPublicKeyInfo,1867800,174500,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,40,2420,1334,DER SubjectPublicKeyInfo,795100,174000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,41,2420,1334,DER SubjectPublicKeyInfo,333500,172800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,42,2420,1334,DER SubjectPublicKeyInfo,1099400,174100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,43,2420,1334,DER SubjectPublicKeyInfo,335300,172200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,44,2420,1334,DER SubjectPublicKeyInfo,487800,173800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,45,2420,1334,DER SubjectPublicKeyInfo,796500,174100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,46,2420,1334,DER SubjectPublicKeyInfo,794000,173500,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,47,2420,1334,DER SubjectPublicKeyInfo,965300,176000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,48,2420,1334,DER SubjectPublicKeyInfo,920700,161300,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,49,2420,1334,DER SubjectPublicKeyInfo,743000,187700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,50,2420,1334,DER SubjectPublicKeyInfo,329400,163200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,51,2420,1334,DER SubjectPublicKeyInfo,594400,160000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,52,2420,1334,DER SubjectPublicKeyInfo,733100,160400,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,53,2420,1334,DER SubjectPublicKeyInfo,732900,160200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,54,2420,1334,DER SubjectPublicKeyInfo,874400,168200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,55,2420,1334,DER SubjectPublicKeyInfo,1676600,117100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,56,2420,1334,DER SubjectPublicKeyInfo,896000,123400,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,57,2420,1334,DER SubjectPublicKeyInfo,406700,107700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,58,2420,1334,DER SubjectPublicKeyInfo,307800,107700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,59,2420,1334,DER SubjectPublicKeyInfo,792200,107200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,60,2420,1334,DER SubjectPublicKeyInfo,307600,107300,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,61,2420,1334,DER SubjectPublicKeyInfo,404800,107000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,62,2420,1334,DER SubjectPublicKeyInfo,500400,108900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,63,2420,1334,DER SubjectPublicKeyInfo,210500,106700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,64,2420,1334,DER SubjectPublicKeyInfo,404200,107600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,65,2420,1334,DER SubjectPublicKeyInfo,501200,107500,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,66,2420,1334,DER SubjectPublicKeyInfo,210500,108700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,67,2420,1334,DER SubjectPublicKeyInfo,404000,107900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,68,2420,1334,DER SubjectPublicKeyInfo,210900,107500,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,69,2420,1334,DER SubjectPublicKeyInfo,696100,107800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,70,2420,1334,DER SubjectPublicKeyInfo,694500,108000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,71,2420,1334,DER SubjectPublicKeyInfo,500500,108300,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,72,2420,1334,DER SubjectPublicKeyInfo,211200,108400,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,73,2420,1334,DER SubjectPublicKeyInfo,790800,107300,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,74,2420,1334,DER SubjectPublicKeyInfo,791400,108000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,75,2420,1334,DER SubjectPublicKeyInfo,695300,107500,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,76,2420,1334,DER SubjectPublicKeyInfo,307500,107700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,77,2420,1334,DER SubjectPublicKeyInfo,404100,106600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,78,2420,1334,DER SubjectPublicKeyInfo,597400,106800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,79,2420,1334,DER SubjectPublicKeyInfo,306100,107900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,80,2420,1334,DER SubjectPublicKeyInfo,209400,108000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,81,2420,1334,DER SubjectPublicKeyInfo,1376200,180200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,82,2420,1334,DER SubjectPublicKeyInfo,667200,185100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,83,2420,1334,DER SubjectPublicKeyInfo,1899100,175000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,84,2420,1334,DER SubjectPublicKeyInfo,1731300,176200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,85,2420,1334,DER SubjectPublicKeyInfo,1107600,191100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,86,2420,1334,DER SubjectPublicKeyInfo,494100,175700,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,87,2420,1334,DER SubjectPublicKeyInfo,1573900,174600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,88,2420,1334,DER SubjectPublicKeyInfo,347400,176100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,89,2420,1334,DER SubjectPublicKeyInfo,648300,175600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,90,2420,1334,DER SubjectPublicKeyInfo,645800,174800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,91,2420,1334,DER SubjectPublicKeyInfo,646600,174800,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,92,2420,1334,DER SubjectPublicKeyInfo,336400,179200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,93,2420,1334,DER SubjectPublicKeyInfo,1572200,176200,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,94,2420,1334,DER SubjectPublicKeyInfo,493200,174000,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,95,2420,1334,DER SubjectPublicKeyInfo,1730500,175600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,96,2420,1334,DER SubjectPublicKeyInfo,490400,175100,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,97,2420,1334,DER SubjectPublicKeyInfo,955500,175900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,98,2420,1334,DER SubjectPublicKeyInfo,335800,174900,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,99,2420,1334,DER SubjectPublicKeyInfo,337100,174600,ok
+small,780,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,100,2420,1334,DER SubjectPublicKeyInfo,336500,174600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,1,2420,1334,DER SubjectPublicKeyInfo,7487400,6380500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,2,2420,1334,DER SubjectPublicKeyInfo,6879200,4798500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,3,2420,1334,DER SubjectPublicKeyInfo,5122100,4563000,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,4,2420,1334,DER SubjectPublicKeyInfo,5363100,4558100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,5,2420,1334,DER SubjectPublicKeyInfo,6911900,4602300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,6,2420,1334,DER SubjectPublicKeyInfo,5750400,4569900,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,7,2420,1334,DER SubjectPublicKeyInfo,5169700,4579500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,8,2420,1334,DER SubjectPublicKeyInfo,4704700,4569700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,9,2420,1334,DER SubjectPublicKeyInfo,4746600,4758500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,10,2420,1334,DER SubjectPublicKeyInfo,7424700,6676500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,11,2420,1334,DER SubjectPublicKeyInfo,6805100,5715500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,12,2420,1334,DER SubjectPublicKeyInfo,7168300,4404700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,13,2420,1334,DER SubjectPublicKeyInfo,4768600,4694900,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,14,2420,1334,DER SubjectPublicKeyInfo,4869500,4559200,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,15,2420,1334,DER SubjectPublicKeyInfo,7088000,5362000,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,16,2420,1334,DER SubjectPublicKeyInfo,5468700,4681400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,17,2420,1334,DER SubjectPublicKeyInfo,5094000,6652300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,18,2420,1334,DER SubjectPublicKeyInfo,8038600,6735200,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,19,2420,1334,DER SubjectPublicKeyInfo,7671800,6309600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,20,2420,1334,DER SubjectPublicKeyInfo,6767500,6436400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,21,2420,1334,DER SubjectPublicKeyInfo,5010600,4702600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,22,2420,1334,DER SubjectPublicKeyInfo,5557100,4975300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,23,2420,1334,DER SubjectPublicKeyInfo,5733400,4707700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,24,2420,1334,DER SubjectPublicKeyInfo,5193600,4713700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,25,2420,1334,DER SubjectPublicKeyInfo,4853200,4713100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,26,2420,1334,DER SubjectPublicKeyInfo,5602600,4538200,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,27,2420,1334,DER SubjectPublicKeyInfo,4758700,4876800,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,28,2420,1334,DER SubjectPublicKeyInfo,4755300,4551600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,29,2420,1334,DER SubjectPublicKeyInfo,5034500,4552100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,30,2420,1334,DER SubjectPublicKeyInfo,7074200,6674100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,31,2420,1334,DER SubjectPublicKeyInfo,7583900,6507300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,32,2420,1334,DER SubjectPublicKeyInfo,4956200,4507800,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,33,2420,1334,DER SubjectPublicKeyInfo,4619300,4498300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,34,2420,1334,DER SubjectPublicKeyInfo,5352000,4371600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,35,2420,1334,DER SubjectPublicKeyInfo,4634900,4342000,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,36,2420,1334,DER SubjectPublicKeyInfo,4535900,4356900,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,37,2420,1334,DER SubjectPublicKeyInfo,4621400,4336400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,38,2420,1334,DER SubjectPublicKeyInfo,4580200,4462600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,39,2420,1334,DER SubjectPublicKeyInfo,4717800,4456000,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,40,2420,1334,DER SubjectPublicKeyInfo,7238100,6698700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,41,2420,1334,DER SubjectPublicKeyInfo,7285500,6753400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,42,2420,1334,DER SubjectPublicKeyInfo,7355400,4570500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,43,2420,1334,DER SubjectPublicKeyInfo,5126300,4795100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,44,2420,1334,DER SubjectPublicKeyInfo,4752200,4682600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,45,2420,1334,DER SubjectPublicKeyInfo,4894500,4773900,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,46,2420,1334,DER SubjectPublicKeyInfo,4859700,5013600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,47,2420,1334,DER SubjectPublicKeyInfo,5289300,4683500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,48,2420,1334,DER SubjectPublicKeyInfo,4965900,4658800,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,49,2420,1334,DER SubjectPublicKeyInfo,6966500,5978200,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,50,2420,1334,DER SubjectPublicKeyInfo,4714700,4476100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,51,2420,1334,DER SubjectPublicKeyInfo,4549300,6798100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,52,2420,1334,DER SubjectPublicKeyInfo,7787200,6712000,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,53,2420,1334,DER SubjectPublicKeyInfo,5958100,4542300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,54,2420,1334,DER SubjectPublicKeyInfo,5163700,4690700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,55,2420,1334,DER SubjectPublicKeyInfo,6049200,4994200,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,56,2420,1334,DER SubjectPublicKeyInfo,5116600,4740600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,57,2420,1334,DER SubjectPublicKeyInfo,5586800,4725600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,58,2420,1334,DER SubjectPublicKeyInfo,5863000,4801600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,59,2420,1334,DER SubjectPublicKeyInfo,5162200,4674100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,60,2420,1334,DER SubjectPublicKeyInfo,4867500,5075700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,61,2420,1334,DER SubjectPublicKeyInfo,5033100,4668900,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,62,2420,1334,DER SubjectPublicKeyInfo,5187900,4695600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,63,2420,1334,DER SubjectPublicKeyInfo,7161300,5775600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,64,2420,1334,DER SubjectPublicKeyInfo,4465600,4359700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,65,2420,1334,DER SubjectPublicKeyInfo,5868400,4626100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,66,2420,1334,DER SubjectPublicKeyInfo,5759000,4659500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,67,2420,1334,DER SubjectPublicKeyInfo,5614500,4787500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,68,2420,1334,DER SubjectPublicKeyInfo,5743200,4593800,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,69,2420,1334,DER SubjectPublicKeyInfo,4768500,4724500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,70,2420,1334,DER SubjectPublicKeyInfo,5643300,4596700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,71,2420,1334,DER SubjectPublicKeyInfo,4812400,4537600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,72,2420,1334,DER SubjectPublicKeyInfo,5050800,5393300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,73,2420,1334,DER SubjectPublicKeyInfo,7016200,6651000,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,74,2420,1334,DER SubjectPublicKeyInfo,7289100,6849100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,75,2420,1334,DER SubjectPublicKeyInfo,6713400,6533300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,76,2420,1334,DER SubjectPublicKeyInfo,7773100,6273600,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,77,2420,1334,DER SubjectPublicKeyInfo,7246500,6040500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,78,2420,1334,DER SubjectPublicKeyInfo,7334600,6556200,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,79,2420,1334,DER SubjectPublicKeyInfo,6512900,6657400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,80,2420,1334,DER SubjectPublicKeyInfo,7193900,6690800,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,81,2420,1334,DER SubjectPublicKeyInfo,7266400,6645300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,82,2420,1334,DER SubjectPublicKeyInfo,7042600,5531500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,83,2420,1334,DER SubjectPublicKeyInfo,4965200,4790300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,84,2420,1334,DER SubjectPublicKeyInfo,7102500,6366700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,85,2420,1334,DER SubjectPublicKeyInfo,6787900,6456300,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,86,2420,1334,DER SubjectPublicKeyInfo,6954900,6521400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,87,2420,1334,DER SubjectPublicKeyInfo,6735400,6400700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,88,2420,1334,DER SubjectPublicKeyInfo,7327000,6490500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,89,2420,1334,DER SubjectPublicKeyInfo,7193000,5608200,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,90,2420,1334,DER SubjectPublicKeyInfo,5960100,4607500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,91,2420,1334,DER SubjectPublicKeyInfo,4915800,4588400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,92,2420,1334,DER SubjectPublicKeyInfo,6533900,6663700,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,93,2420,1334,DER SubjectPublicKeyInfo,6818100,6668400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,94,2420,1334,DER SubjectPublicKeyInfo,5630700,4898400,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,95,2420,1334,DER SubjectPublicKeyInfo,4917800,4550500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,96,2420,1334,DER SubjectPublicKeyInfo,5425200,4380800,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,97,2420,1334,DER SubjectPublicKeyInfo,4453700,4486000,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,98,2420,1334,DER SubjectPublicKeyInfo,4645800,4462100,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,99,2420,1334,DER SubjectPublicKeyInfo,6343100,6147500,ok
+medium,2097152,8,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,100,2420,1334,DER SubjectPublicKeyInfo,7174400,6121300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,1,2420,1334,DER SubjectPublicKeyInfo,27038300,23374300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,2,2420,1334,DER SubjectPublicKeyInfo,23553700,27421200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,3,2420,1334,DER SubjectPublicKeyInfo,31389200,25428900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,4,2420,1334,DER SubjectPublicKeyInfo,31681300,28828300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,5,2420,1334,DER SubjectPublicKeyInfo,25159400,24931300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,6,2420,1334,DER SubjectPublicKeyInfo,24136300,23276200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,7,2420,1334,DER SubjectPublicKeyInfo,22810300,21405800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,8,2420,1334,DER SubjectPublicKeyInfo,26218700,22485600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,9,2420,1334,DER SubjectPublicKeyInfo,31636100,25393400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,10,2420,1334,DER SubjectPublicKeyInfo,25702500,29048700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,11,2420,1334,DER SubjectPublicKeyInfo,23006500,25801800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,12,2420,1334,DER SubjectPublicKeyInfo,33125600,28434100,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,13,2420,1334,DER SubjectPublicKeyInfo,31047600,24296400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,14,2420,1334,DER SubjectPublicKeyInfo,24797900,30191000,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,15,2420,1334,DER SubjectPublicKeyInfo,23130100,32007800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,16,2420,1334,DER SubjectPublicKeyInfo,22514600,22260600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,17,2420,1334,DER SubjectPublicKeyInfo,21560200,22235500,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,18,2420,1334,DER SubjectPublicKeyInfo,22829300,22007800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,19,2420,1334,DER SubjectPublicKeyInfo,22399700,21818400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,20,2420,1334,DER SubjectPublicKeyInfo,26001200,28480400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,21,2420,1334,DER SubjectPublicKeyInfo,22812500,21760200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,22,2420,1334,DER SubjectPublicKeyInfo,22588900,24258400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,23,2420,1334,DER SubjectPublicKeyInfo,24932600,25433000,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,24,2420,1334,DER SubjectPublicKeyInfo,23442100,22716200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,25,2420,1334,DER SubjectPublicKeyInfo,23972700,23533200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,26,2420,1334,DER SubjectPublicKeyInfo,25694600,32196300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,27,2420,1334,DER SubjectPublicKeyInfo,22631300,25339900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,28,2420,1334,DER SubjectPublicKeyInfo,30845600,23578200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,29,2420,1334,DER SubjectPublicKeyInfo,28476200,29293200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,30,2420,1334,DER SubjectPublicKeyInfo,25544300,23542900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,31,2420,1334,DER SubjectPublicKeyInfo,23294300,22879600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,32,2420,1334,DER SubjectPublicKeyInfo,27426200,22537900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,33,2420,1334,DER SubjectPublicKeyInfo,25316500,21670200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,34,2420,1334,DER SubjectPublicKeyInfo,25498100,25859700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,35,2420,1334,DER SubjectPublicKeyInfo,22469700,23828800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,36,2420,1334,DER SubjectPublicKeyInfo,24763700,27298000,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,37,2420,1334,DER SubjectPublicKeyInfo,31923700,30868000,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,38,2420,1334,DER SubjectPublicKeyInfo,23286900,30458700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,39,2420,1334,DER SubjectPublicKeyInfo,25486200,28065300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,40,2420,1334,DER SubjectPublicKeyInfo,28859100,27844700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,41,2420,1334,DER SubjectPublicKeyInfo,34251300,25421100,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,42,2420,1334,DER SubjectPublicKeyInfo,30725800,25300800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,43,2420,1334,DER SubjectPublicKeyInfo,24883700,24989600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,44,2420,1334,DER SubjectPublicKeyInfo,25318800,23443500,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,45,2420,1334,DER SubjectPublicKeyInfo,23784700,23093600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,46,2420,1334,DER SubjectPublicKeyInfo,23137600,22587800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,47,2420,1334,DER SubjectPublicKeyInfo,23540100,24889400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,48,2420,1334,DER SubjectPublicKeyInfo,22680800,22807600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,49,2420,1334,DER SubjectPublicKeyInfo,23274900,23007100,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,50,2420,1334,DER SubjectPublicKeyInfo,27956400,27531000,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,51,2420,1334,DER SubjectPublicKeyInfo,25855000,23325600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,52,2420,1334,DER SubjectPublicKeyInfo,24337600,27958600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,53,2420,1334,DER SubjectPublicKeyInfo,24908400,25322200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,54,2420,1334,DER SubjectPublicKeyInfo,23318800,23331900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,55,2420,1334,DER SubjectPublicKeyInfo,23165900,27466300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,56,2420,1334,DER SubjectPublicKeyInfo,22595900,22874900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,57,2420,1334,DER SubjectPublicKeyInfo,25897100,23445600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,58,2420,1334,DER SubjectPublicKeyInfo,30522200,22352600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,59,2420,1334,DER SubjectPublicKeyInfo,28756100,32374000,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,60,2420,1334,DER SubjectPublicKeyInfo,22281400,21657600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,61,2420,1334,DER SubjectPublicKeyInfo,25287800,24392500,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,62,2420,1334,DER SubjectPublicKeyInfo,23208300,23600600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,63,2420,1334,DER SubjectPublicKeyInfo,29189000,24131100,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,64,2420,1334,DER SubjectPublicKeyInfo,23853500,22896900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,65,2420,1334,DER SubjectPublicKeyInfo,24072900,22704200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,66,2420,1334,DER SubjectPublicKeyInfo,26600600,23075100,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,67,2420,1334,DER SubjectPublicKeyInfo,26144800,24801700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,68,2420,1334,DER SubjectPublicKeyInfo,23683400,25484800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,69,2420,1334,DER SubjectPublicKeyInfo,23304100,25266600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,70,2420,1334,DER SubjectPublicKeyInfo,27316600,28560700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,71,2420,1334,DER SubjectPublicKeyInfo,30415900,33009000,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,72,2420,1334,DER SubjectPublicKeyInfo,24395600,24718800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,73,2420,1334,DER SubjectPublicKeyInfo,23548200,23077700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,74,2420,1334,DER SubjectPublicKeyInfo,23807100,22396600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,75,2420,1334,DER SubjectPublicKeyInfo,23182600,23380400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,76,2420,1334,DER SubjectPublicKeyInfo,22848700,23116900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,77,2420,1334,DER SubjectPublicKeyInfo,23610500,23069800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,78,2420,1334,DER SubjectPublicKeyInfo,28614700,27789400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,79,2420,1334,DER SubjectPublicKeyInfo,23342700,29994800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,80,2420,1334,DER SubjectPublicKeyInfo,23963500,25231500,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,81,2420,1334,DER SubjectPublicKeyInfo,31687700,28743200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,82,2420,1334,DER SubjectPublicKeyInfo,23217200,24272800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,83,2420,1334,DER SubjectPublicKeyInfo,26312500,25849300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,84,2420,1334,DER SubjectPublicKeyInfo,23496600,25030200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,85,2420,1334,DER SubjectPublicKeyInfo,24471700,23664300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,86,2420,1334,DER SubjectPublicKeyInfo,24184500,24870900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,87,2420,1334,DER SubjectPublicKeyInfo,24012700,31871900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,88,2420,1334,DER SubjectPublicKeyInfo,23937100,22467400,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,89,2420,1334,DER SubjectPublicKeyInfo,24630600,22765200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,90,2420,1334,DER SubjectPublicKeyInfo,23064500,25290700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,91,2420,1334,DER SubjectPublicKeyInfo,27182700,24600800,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,92,2420,1334,DER SubjectPublicKeyInfo,21845700,24379600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,93,2420,1334,DER SubjectPublicKeyInfo,22352500,31066100,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,94,2420,1334,DER SubjectPublicKeyInfo,26008200,30546900,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,95,2420,1334,DER SubjectPublicKeyInfo,28763100,31494600,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,96,2420,1334,DER SubjectPublicKeyInfo,34095400,23692700,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,97,2420,1334,DER SubjectPublicKeyInfo,23868200,23140100,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,98,2420,1334,DER SubjectPublicKeyInfo,22843700,31265200,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,99,2420,1334,DER SubjectPublicKeyInfo,23887000,23166300,ok
+near-limit,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,100,2420,1334,DER SubjectPublicKeyInfo,24144400,23815600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),1,7856,32,FIPS 205 raw,343454100,349900,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),2,7856,32,FIPS 205 raw,355213900,334300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),3,7856,32,FIPS 205 raw,356591100,345700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),4,7856,32,FIPS 205 raw,364621100,322400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),5,7856,32,FIPS 205 raw,346102900,301600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),6,7856,32,FIPS 205 raw,334476700,339100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),7,7856,32,FIPS 205 raw,359238100,522100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),8,7856,32,FIPS 205 raw,355414300,341500,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),9,7856,32,FIPS 205 raw,341214200,342100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),10,7856,32,FIPS 205 raw,363073600,526300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),11,7856,32,FIPS 205 raw,349300400,350300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),12,7856,32,FIPS 205 raw,350265000,314500,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),13,7856,32,FIPS 205 raw,339194800,334900,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),14,7856,32,FIPS 205 raw,335352200,326200,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),15,7856,32,FIPS 205 raw,364848900,331600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),16,7856,32,FIPS 205 raw,358895800,339400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),17,7856,32,FIPS 205 raw,339494700,396600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),18,7856,32,FIPS 205 raw,340157000,321600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),19,7856,32,FIPS 205 raw,335066600,307600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),20,7856,32,FIPS 205 raw,330021700,342800,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),21,7856,32,FIPS 205 raw,352432600,325600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),22,7856,32,FIPS 205 raw,347380300,532600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),23,7856,32,FIPS 205 raw,382432200,319200,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),24,7856,32,FIPS 205 raw,352785700,320400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),25,7856,32,FIPS 205 raw,353307000,343400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),26,7856,32,FIPS 205 raw,337893800,337600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),27,7856,32,FIPS 205 raw,365935200,331200,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),28,7856,32,FIPS 205 raw,356807400,363700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),29,7856,32,FIPS 205 raw,342239700,438300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),30,7856,32,FIPS 205 raw,352727300,350700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),31,7856,32,FIPS 205 raw,338616900,330300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),32,7856,32,FIPS 205 raw,336209900,332200,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),33,7856,32,FIPS 205 raw,349193700,338400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),34,7856,32,FIPS 205 raw,361972600,533100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),35,7856,32,FIPS 205 raw,359994500,329200,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),36,7856,32,FIPS 205 raw,361126600,327700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),37,7856,32,FIPS 205 raw,343276800,486300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),38,7856,32,FIPS 205 raw,339847700,329600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),39,7856,32,FIPS 205 raw,368727800,344800,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),40,7856,32,FIPS 205 raw,411142300,482600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),41,7856,32,FIPS 205 raw,366117100,342100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),42,7856,32,FIPS 205 raw,344888400,354300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),43,7856,32,FIPS 205 raw,348678500,485600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),44,7856,32,FIPS 205 raw,351808500,338100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),45,7856,32,FIPS 205 raw,350896200,346500,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),46,7856,32,FIPS 205 raw,347278900,321500,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),47,7856,32,FIPS 205 raw,370562100,354800,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),48,7856,32,FIPS 205 raw,343729300,335100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),49,7856,32,FIPS 205 raw,359878800,331600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),50,7856,32,FIPS 205 raw,331907700,527900,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),51,7856,32,FIPS 205 raw,363322300,311800,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),52,7856,32,FIPS 205 raw,345125100,343600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),53,7856,32,FIPS 205 raw,335514100,503600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),54,7856,32,FIPS 205 raw,332090400,327600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),55,7856,32,FIPS 205 raw,369690200,356900,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),56,7856,32,FIPS 205 raw,369975800,338700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),57,7856,32,FIPS 205 raw,328584000,318000,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),58,7856,32,FIPS 205 raw,334793100,341000,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),59,7856,32,FIPS 205 raw,356278100,490500,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),60,7856,32,FIPS 205 raw,329915400,334600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),61,7856,32,FIPS 205 raw,325745500,328500,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),62,7856,32,FIPS 205 raw,332307300,380100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),63,7856,32,FIPS 205 raw,338372800,320800,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),64,7856,32,FIPS 205 raw,326971300,339700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),65,7856,32,FIPS 205 raw,343471500,336200,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),66,7856,32,FIPS 205 raw,356219400,334100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),67,7856,32,FIPS 205 raw,367582800,327500,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),68,7856,32,FIPS 205 raw,335499200,340900,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),69,7856,32,FIPS 205 raw,375621700,336900,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),70,7856,32,FIPS 205 raw,375997700,350400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),71,7856,32,FIPS 205 raw,388509500,348000,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),72,7856,32,FIPS 205 raw,362371800,355400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),73,7856,32,FIPS 205 raw,361819500,351000,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),74,7856,32,FIPS 205 raw,345577700,326500,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),75,7856,32,FIPS 205 raw,347911800,322100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),76,7856,32,FIPS 205 raw,346984100,346200,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),77,7856,32,FIPS 205 raw,355454500,339700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),78,7856,32,FIPS 205 raw,348137000,340300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),79,7856,32,FIPS 205 raw,379950700,343400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),80,7856,32,FIPS 205 raw,355634500,544800,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),81,7856,32,FIPS 205 raw,363874000,322700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),82,7856,32,FIPS 205 raw,339935200,559000,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),83,7856,32,FIPS 205 raw,345784400,352300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),84,7856,32,FIPS 205 raw,365806400,335200,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),85,7856,32,FIPS 205 raw,362448700,496600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),86,7856,32,FIPS 205 raw,367288700,529600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),87,7856,32,FIPS 205 raw,340011600,329600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),88,7856,32,FIPS 205 raw,368450000,312700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),89,7856,32,FIPS 205 raw,338721200,317400,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),90,7856,32,FIPS 205 raw,351564800,328600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),91,7856,32,FIPS 205 raw,348752100,336300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),92,7856,32,FIPS 205 raw,344551000,337100,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),93,7856,32,FIPS 205 raw,338619400,337000,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),94,7856,32,FIPS 205 raw,378883600,329000,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),95,7856,32,FIPS 205 raw,380724200,332300,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),96,7856,32,FIPS 205 raw,392895000,346000,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),97,7856,32,FIPS 205 raw,334207200,343900,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),98,7856,32,FIPS 205 raw,356852300,319600,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),99,7856,32,FIPS 205 raw,362186900,332700,ok
+small,780,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),100,7856,32,FIPS 205 raw,340573000,567100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),1,7856,32,FIPS 205 raw,370314600,2075100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),2,7856,32,FIPS 205 raw,350082800,2051800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),3,7856,32,FIPS 205 raw,370409900,2046500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),4,7856,32,FIPS 205 raw,352085500,2113000,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),5,7856,32,FIPS 205 raw,351998800,2697300,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),6,7856,32,FIPS 205 raw,370157500,2014000,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),7,7856,32,FIPS 205 raw,382658000,2931500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),8,7856,32,FIPS 205 raw,358663700,2072100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),9,7856,32,FIPS 205 raw,344808600,2804500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),10,7856,32,FIPS 205 raw,370389800,2029400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),11,7856,32,FIPS 205 raw,359815700,2143500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),12,7856,32,FIPS 205 raw,332686400,2156200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),13,7856,32,FIPS 205 raw,348181300,2585800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),14,7856,32,FIPS 205 raw,371279000,2064600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),15,7856,32,FIPS 205 raw,336141400,2146600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),16,7856,32,FIPS 205 raw,353534600,2003900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),17,7856,32,FIPS 205 raw,374682900,2030100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),18,7856,32,FIPS 205 raw,351178300,2906600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),19,7856,32,FIPS 205 raw,362110700,2080500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),20,7856,32,FIPS 205 raw,356654200,2557400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),21,7856,32,FIPS 205 raw,368084500,3083600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),22,7856,32,FIPS 205 raw,366411800,2030900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),23,7856,32,FIPS 205 raw,336902000,2072600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),24,7856,32,FIPS 205 raw,366056500,2892800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),25,7856,32,FIPS 205 raw,346699800,2140400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),26,7856,32,FIPS 205 raw,341282000,2048200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),27,7856,32,FIPS 205 raw,352978100,3182100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),28,7856,32,FIPS 205 raw,380896600,2079400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),29,7856,32,FIPS 205 raw,348820200,2145100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),30,7856,32,FIPS 205 raw,370096000,2670700,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),31,7856,32,FIPS 205 raw,390476700,3179400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),32,7856,32,FIPS 205 raw,357915200,2341200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),33,7856,32,FIPS 205 raw,340063600,2021800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),34,7856,32,FIPS 205 raw,326713700,2040700,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),35,7856,32,FIPS 205 raw,336271000,2136500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),36,7856,32,FIPS 205 raw,345688300,2065500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),37,7856,32,FIPS 205 raw,349320700,2749900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),38,7856,32,FIPS 205 raw,333913800,2954000,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),39,7856,32,FIPS 205 raw,378495700,2027900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),40,7856,32,FIPS 205 raw,370854400,2092500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),41,7856,32,FIPS 205 raw,346078000,2023700,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),42,7856,32,FIPS 205 raw,381006100,2040400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),43,7856,32,FIPS 205 raw,350685700,2595300,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),44,7856,32,FIPS 205 raw,372247300,2035500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),45,7856,32,FIPS 205 raw,350480100,2813100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),46,7856,32,FIPS 205 raw,363967400,2607600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),47,7856,32,FIPS 205 raw,368664600,2056200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),48,7856,32,FIPS 205 raw,342711000,2507700,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),49,7856,32,FIPS 205 raw,362818100,2149500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),50,7856,32,FIPS 205 raw,358356500,2060700,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),51,7856,32,FIPS 205 raw,358364000,2061600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),52,7856,32,FIPS 205 raw,336518400,2025200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),53,7856,32,FIPS 205 raw,367905300,2697300,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),54,7856,32,FIPS 205 raw,360190400,2047100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),55,7856,32,FIPS 205 raw,332276600,2110300,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),56,7856,32,FIPS 205 raw,364276700,2068700,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),57,7856,32,FIPS 205 raw,369854700,2017500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),58,7856,32,FIPS 205 raw,365564500,2546600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),59,7856,32,FIPS 205 raw,359660900,2817000,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),60,7856,32,FIPS 205 raw,390875700,2028600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),61,7856,32,FIPS 205 raw,370744200,2273600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),62,7856,32,FIPS 205 raw,327746700,2123400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),63,7856,32,FIPS 205 raw,364506100,2281400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),64,7856,32,FIPS 205 raw,379290500,2980800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),65,7856,32,FIPS 205 raw,381657800,2100500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),66,7856,32,FIPS 205 raw,368523900,2043800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),67,7856,32,FIPS 205 raw,345962600,2037400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),68,7856,32,FIPS 205 raw,331565900,2100900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),69,7856,32,FIPS 205 raw,346587600,2076400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),70,7856,32,FIPS 205 raw,364068900,2181900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),71,7856,32,FIPS 205 raw,367818000,2049200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),72,7856,32,FIPS 205 raw,358943200,2043300,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),73,7856,32,FIPS 205 raw,358554700,2839200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),74,7856,32,FIPS 205 raw,361849100,2040200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),75,7856,32,FIPS 205 raw,356478900,2532300,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),76,7856,32,FIPS 205 raw,373206000,2814200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),77,7856,32,FIPS 205 raw,363415400,2017800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),78,7856,32,FIPS 205 raw,354919800,2204000,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),79,7856,32,FIPS 205 raw,351642200,2058800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),80,7856,32,FIPS 205 raw,363687900,2557700,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),81,7856,32,FIPS 205 raw,353302500,2098200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),82,7856,32,FIPS 205 raw,372962900,2014000,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),83,7856,32,FIPS 205 raw,372687100,2051500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),84,7856,32,FIPS 205 raw,357342200,2222200,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),85,7856,32,FIPS 205 raw,337344800,2082400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),86,7856,32,FIPS 205 raw,365233300,2643100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),87,7856,32,FIPS 205 raw,361109200,2906900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),88,7856,32,FIPS 205 raw,365265700,2796800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),89,7856,32,FIPS 205 raw,355509100,2781900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),90,7856,32,FIPS 205 raw,361012600,2985800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),91,7856,32,FIPS 205 raw,381296400,2770400,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),92,7856,32,FIPS 205 raw,362607800,2319600,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),93,7856,32,FIPS 205 raw,333788200,2018300,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),94,7856,32,FIPS 205 raw,357897900,1996800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),95,7856,32,FIPS 205 raw,335585900,2110800,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),96,7856,32,FIPS 205 raw,345805500,2019000,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),97,7856,32,FIPS 205 raw,374664300,2024900,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),98,7856,32,FIPS 205 raw,349127300,2177100,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),99,7856,32,FIPS 205 raw,373593100,2033500,ok
+medium,2097152,8,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),100,7856,32,FIPS 205 raw,375265300,2032000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),1,7856,32,FIPS 205 raw,369532300,9092000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),2,7856,32,FIPS 205 raw,374622700,8912700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),3,7856,32,FIPS 205 raw,386948800,8994100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),4,7856,32,FIPS 205 raw,347567100,9066900,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),5,7856,32,FIPS 205 raw,348488200,8659500,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),6,7856,32,FIPS 205 raw,360235200,9307200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),7,7856,32,FIPS 205 raw,369533500,8812600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),8,7856,32,FIPS 205 raw,370584100,8605100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),9,7856,32,FIPS 205 raw,368322800,9129900,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),10,7856,32,FIPS 205 raw,354672600,10752700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),11,7856,32,FIPS 205 raw,362355800,8834500,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),12,7856,32,FIPS 205 raw,348376000,9119700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),13,7856,32,FIPS 205 raw,378081500,8703000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),14,7856,32,FIPS 205 raw,368941200,11992300,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),15,7856,32,FIPS 205 raw,368659900,9280600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),16,7856,32,FIPS 205 raw,384705000,8909100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),17,7856,32,FIPS 205 raw,348456100,9078800,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),18,7856,32,FIPS 205 raw,378571400,8800700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),19,7856,32,FIPS 205 raw,354119100,11758800,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),20,7856,32,FIPS 205 raw,360280700,9186600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),21,7856,32,FIPS 205 raw,401392200,8588700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),22,7856,32,FIPS 205 raw,356930000,9259800,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),23,7856,32,FIPS 205 raw,364620400,8908600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),24,7856,32,FIPS 205 raw,358603600,8658700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),25,7856,32,FIPS 205 raw,362008700,9047100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),26,7856,32,FIPS 205 raw,379929500,11705700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),27,7856,32,FIPS 205 raw,359783700,8773200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),28,7856,32,FIPS 205 raw,380023000,9012800,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),29,7856,32,FIPS 205 raw,362294500,9465700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),30,7856,32,FIPS 205 raw,355676100,9086800,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),31,7856,32,FIPS 205 raw,349702100,9005100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),32,7856,32,FIPS 205 raw,357879900,11733700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),33,7856,32,FIPS 205 raw,383621200,9952000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),34,7856,32,FIPS 205 raw,343468000,11129500,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),35,7856,32,FIPS 205 raw,359004700,8616000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),36,7856,32,FIPS 205 raw,353004200,9088000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),37,7856,32,FIPS 205 raw,352502800,11372100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),38,7856,32,FIPS 205 raw,374045900,8731700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),39,7856,32,FIPS 205 raw,370679300,9929300,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),40,7856,32,FIPS 205 raw,371207100,8542000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),41,7856,32,FIPS 205 raw,368072600,8964800,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),42,7856,32,FIPS 205 raw,354465000,9083000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),43,7856,32,FIPS 205 raw,379411800,8613000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),44,7856,32,FIPS 205 raw,380087000,9129900,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),45,7856,32,FIPS 205 raw,411515800,10029400,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),46,7856,32,FIPS 205 raw,387745100,10803400,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),47,7856,32,FIPS 205 raw,385035700,9284200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),48,7856,32,FIPS 205 raw,338813600,9003700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),49,7856,32,FIPS 205 raw,352369000,10642200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),50,7856,32,FIPS 205 raw,354127800,9251200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),51,7856,32,FIPS 205 raw,365759000,11399200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),52,7856,32,FIPS 205 raw,373369000,9094700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),53,7856,32,FIPS 205 raw,373423900,10004500,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),54,7856,32,FIPS 205 raw,345479600,9068500,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),55,7856,32,FIPS 205 raw,375255400,8868000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),56,7856,32,FIPS 205 raw,349116700,9026700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),57,7856,32,FIPS 205 raw,344387000,8679000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),58,7856,32,FIPS 205 raw,340638800,8859200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),59,7856,32,FIPS 205 raw,377119000,10918200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),60,7856,32,FIPS 205 raw,367426100,11666000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),61,7856,32,FIPS 205 raw,367280300,8953700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),62,7856,32,FIPS 205 raw,355772900,10442300,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),63,7856,32,FIPS 205 raw,353118200,9157600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),64,7856,32,FIPS 205 raw,375420200,9786200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),65,7856,32,FIPS 205 raw,369518000,9047100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),66,7856,32,FIPS 205 raw,374861500,9807600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),67,7856,32,FIPS 205 raw,374459400,8898100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),68,7856,32,FIPS 205 raw,359983600,8710200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),69,7856,32,FIPS 205 raw,356764400,10869700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),70,7856,32,FIPS 205 raw,375278000,9080000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),71,7856,32,FIPS 205 raw,361570100,8831000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),72,7856,32,FIPS 205 raw,360249500,11742600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),73,7856,32,FIPS 205 raw,376117800,9002200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),74,7856,32,FIPS 205 raw,355360600,11174300,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),75,7856,32,FIPS 205 raw,350075800,9092400,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),76,7856,32,FIPS 205 raw,379137600,9008500,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),77,7856,32,FIPS 205 raw,353562000,8709000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),78,7856,32,FIPS 205 raw,344739800,9652100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),79,7856,32,FIPS 205 raw,360895700,8902000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),80,7856,32,FIPS 205 raw,384812100,9445500,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),81,7856,32,FIPS 205 raw,365811900,9084700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),82,7856,32,FIPS 205 raw,382206600,8982300,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),83,7856,32,FIPS 205 raw,369599700,9118400,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),84,7856,32,FIPS 205 raw,353248300,8972900,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),85,7856,32,FIPS 205 raw,380786700,8791900,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),86,7856,32,FIPS 205 raw,340387500,9019700,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),87,7856,32,FIPS 205 raw,421585100,10949400,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),88,7856,32,FIPS 205 raw,380693400,9186300,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),89,7856,32,FIPS 205 raw,358988900,9298100,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),90,7856,32,FIPS 205 raw,374228700,8839600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),91,7856,32,FIPS 205 raw,339016700,9172600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),92,7856,32,FIPS 205 raw,361429000,11031600,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),93,7856,32,FIPS 205 raw,370934300,8692200,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),94,7856,32,FIPS 205 raw,379717200,9237000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),95,7856,32,FIPS 205 raw,370743200,10949500,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),96,7856,32,FIPS 205 raw,346077100,9004800,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),97,7856,32,FIPS 205 raw,359827500,9221000,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),98,7856,32,FIPS 205 raw,354890900,8914300,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),99,7856,32,FIPS 205 raw,341403000,8911800,ok
+near-limit,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),100,7856,32,FIPS 205 raw,351247000,9058600,ok

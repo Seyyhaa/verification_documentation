@@ -1,0 +1,50 @@
+{
+  "timestamp_utc": "2026-11-25T18:14:45.059461+00:00",
+  "os": "Windows-10-10.0.19044-SP0",
+  "machine": "AMD64",
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11370H @ 3.30GHz",
+  "logical_cpu_count": 8,
+  "python": "3.12.10",
+  "backends": {
+    "openssl": "OpenSSL 4.0.3 29 Sep 2026",
+    "cryptography": "50.0.2",
+    "pqcrypto": "1.0.0"
+  },
+  "dependencies": {
+    "PyMuPDF": "2.1",
+    "Pillow": "13.0.0",
+    "qiskit": "2.6.2",
+    "qiskit-aer": "0.18.4",
+    "streamlit": "1.67.0"
+  },
+  "iterations": 100,
+  "warmups": 5,
+  "pdf_iterations": 5,
+  "crypto_boundary": "perf_counter_ns around each in-memory adapter call, including Python/native dispatch and message processing. Excludes key generation, key serialization/loading, subprocess startup, disk I/O, PDF parsing, JSON/base64 packaging, and PDF comparison.",
+  "percentile_rule": "Nearest rank, ceil(0.95 \u00d7 n).",
+  "parameters": {
+    "RSA-PSS-2048": "RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt",
+    "ML-DSA-44": "FIPS 204 pure; empty context",
+    "SLH-DSA-SHA2-128s": "FIPS 205 pure; empty context"
+  },
+  "documents": {
+    "small": {
+      "bytes": 780,
+      "pages": 1,
+      "sha256": "3e8f50fe5f28d2e34ab2ec2fb063fa48fa884b613726024e1a8acf0f649dc3de"
+    },
+    "medium": {
+      "bytes": 2097152,
+      "pages": 8,
+      "sha256": "ea825de29b18786e17cc21af436bbf283fd583f56faf8411a3740f74ce656766"
+    },
+    "near-limit": {
+      "bytes": 10485760,
+      "pages": 20,
+      "sha256": "398182c0a0e7ff437e4cbd5d9f774f20c242f78f79f0dbbc7813a7d2b29d8686"
+    }
+  },
+  "pdf_boundary": "Separate in-worker render, text extraction, comparison, and report stages. End-to-end includes worker startup, disk I/O and parsing. OCR was not performed.",
+  "signature_failures": 0,
+  "pdf_failures": 0
+}

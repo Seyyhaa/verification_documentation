@@ -1,0 +1,10 @@
+.runtime/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.local/
+*.sqlite*
+*.pem
+*.key
+

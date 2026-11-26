@@ -1,0 +1,88 @@
+﻿QUANTUM-SAFE DOCUMENT VERIFIER
+Technical workflow
+
+Signing binds a signature to the exact PDF bytes. Verification checks that binding and the signer's local trust status. Comparison shows where the document changed.
+
+Original PDF + private key -> detached signature package
+PDF to check + signature package + registered public key -> signature result and key trust
+Trusted original + PDF to check -> highlighted comparison report
+
+1. SIGN THE PDF
+
+Streamlit reads the upload as binary data. A PDF worker checks the structure and enforces the default limits of 10 MiB and 20 pages. The app loads the selected private key from local SQLite and passes the full, unchanged PDF bytes to RSA-PSS-2048, ML-DSA-44, or SLH-DSA-SHA2-128s.
+
+The app exports a separate .sig file and a JSON package containing the Base64 signature, algorithm configuration, public-key fingerprint, and a descriptive SHA-256 checksum. The PDF stays byte-for-byte unchanged.
+
+Source file: qsdv/signatures.py
+
+2. VERIFY THE SIGNATURE
+
+The app validates the uploaded PDF and parses the signature package. It uses the algorithm and fingerprint to look up a registered public key in SQLite, then checks the signature against the uploaded PDF's exact bytes. The JSON checksum is informational.
+
+A cryptographically valid signature can show "untrusted" until the verifier independently confirms the key's fingerprint and marks it trusted. If you swap in text-edited.pdf while keeping the original signature, verification fails because the signature was created over different bytes.
+
+Source file: qsdv/keys.py
+
+3. LOCATE THE CHANGES
+
+The app loads a saved original or accepts an original PDF with its signature package. It checks that the original's signature is valid and that its key is currently trusted. A worker then renders both documents with PyMuPDF, extracts words and their coordinates, aligns corresponding pages, and compares text and pixels. The dashboard shows the differences and can export a highlighted PDF.
+
+For the sample pair, verification fails on text-edited.pdf, and comparison highlights the change from 1200 to 9200 on page 2. A metadata-only edit can also fail verification while the rendered pages look identical, because the signature covers every byte of the file.
+
+Source file: qsdv/comparison.py
+
+QUANTUM DEMONSTRATION
+
+The Quantum Demonstration runs separately in Qiskit Aer. It demonstrates Shor's order finding for 15 and recovers 3 and 5. The PDF workflow runs on classical hardware.
+
+Source file: qsdv/shor.py
+
+VALIDATION TESTS
+
+Run from the project folder in PowerShell:
+
+  .\.venv\Scripts\python.exe -m pytest -q tests
+
+To run the PDF, signature, and comparison tests only:
+
+  .\.venv\Scripts\python.exe -m pytest -q tests/test_documents.py
+
+Expected results
+
+1. PDF input. Accept a well-formed PDF exactly at the default limits of
+   10 MiB and 20 pages. Reject a PDF one byte over the limit or with 21
+   pages, including when used as either input in Compare Documents.
+   Reject malformed, truncated, or password-protected PDFs and PDFs
+   with a declared embedded image over the 40-megapixel limit.
+
+2. Signature package. Reject malformed JSON, unsupported algorithms or
+   encodings, invalid fingerprints, and invalid Base64 or signature
+   lengths. An uploaded signer name or trust flag has no effect on
+   the local key's trust status or identity.
+
+3. Signature and trust. For all three algorithms, an unchanged PDF
+   reports an unknown key before registration, a valid signature with
+   an untrusted key after registration, and a valid signature with a
+   trusted key after explicit trust. The edited PDF, wrong public key,
+   and corrupted signature each fail verification.
+
+4. Trusted original and comparison. Reject a reference with an invalid
+   signature or an untrusted key. Recheck current trust when retrieving
+   a saved original. Detect the 1200 to 9200 edit on page 2, inserted,
+   deleted, and reordered pages, and localized scan changes. A
+   metadata-only change fails signature verification and produces no
+   visible differences.
+
+5. Dashboard, simulation, and benchmarks. Exercise the dashboard
+   workflows with Streamlit AppTest. Check that Shor's simulation
+   recovers order 4 and factors 3 and 5, and assert that benchmark CSV
+   files contain successful measurements.
+
+Manual acceptance check
+
+  Sign samples/text-original.pdf and download its JSON package.
+  Verify the original, confirm the demo key's fingerprint, and verify
+  again to see the trusted result. Verify samples/text-edited.pdf
+  with the same package and expect a failure. Compare the edited PDF
+  against the trusted original and open the report to confirm the
+  highlighted change on page 2.

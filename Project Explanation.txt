@@ -1,0 +1,22 @@
+Quantum-Safe Document Verifier
+
+What the project does
+Our app signs PDFs, checks whether a signed PDF has changed, and compares an edited copy with a verified original. It also compares three signature algorithms and demonstrates why Shor's algorithm matters for RSA.
+
+Technologies used
+- Python 3.12 and Streamlit run the local dashboard.
+- cryptography with OpenSSL handles RSA-PSS-2048 and ML-DSA-44. pqcrypto handles SLH-DSA-SHA2-128s. The last two algorithms are post-quantum signature schemes.
+- PyMuPDF extracts text and renders PDF pages. Pillow helps compare images and draw highlights.
+- SQLite stores local demo keys, public-key trust decisions, and verified document versions.
+- Qiskit Aer simulates Shor's algorithm and shows how it recovers 3 and 5 from 15.
+- pytest checks signing, verification, PDF comparison, and the quantum demo. All 14 tests passed locally.
+
+How the pieces connect
+Streamlit sends the uploaded PDF to a validation worker. The signing module signs the exact file bytes with a private key and exports the signature separately. Verification checks those bytes with the matching public key and shows whether that key is trusted. With a verified original, the comparison worker aligns pages and highlights changes in text, images, or page order.
+
+Benchmark and limits
+We measured signing and verification times and compared signature and public-key sizes. The app uses local demo keys, has no OCR for scanned text, and simulates Shor on the small teaching example of 15.
+
+Run from the project folder in PowerShell
+.\.venv\Scripts\python.exe -m streamlit run app.py
+Open http://127.0.0.1:8501 in your browser.
