@@ -125,7 +125,10 @@ class KeyStore:
         except (ValueError, TypeError, UnsupportedAlgorithm) as exc:
             raise ProcessingError("The registered public key could not be used.") from exc
         if not valid:
-            return Verification("failed", "Verification failed. The bytes, signature, or selected key may differ.")
+            return Verification(
+                "failed",
+                "Signature verification failed. The document may have been changed, or the signature or public key may be incorrect."
+            )
         if not trusted:
             return Verification("untrusted", "Signature is cryptographically valid. The key is untrusted.")
         return Verification("trusted", "Valid signature with a trusted key.", identity)

@@ -286,41 +286,356 @@ def benchmark_page():
             st.json(json.loads(metadata.read_bytes()))
 
 
+
+
 def quantum_page():
-    st.header("Quantum Demonstration")
-    st.write("Qiskit Aer simulates phase estimation for multiplication by 2 modulo 15.")
-    shots = st.select_slider("Measurement shots", options=[1, 16, 64, 256, 1024], value=256)
-    seed = st.number_input("Simulator seed", min_value=0, max_value=2**31 - 1, value=42, step=1)
-    if st.button("Run Aer simulation", type="primary"):
+    import pandas as pd
+    import streamlit as st
+    from math import gcd
+
+    N = 15
+    BASE = 2
+    COUNTING_QUBITS = 4
+    WORK_QUBITS = 4
+
+    st.header("Shor's Algorithm: Quantum Demonstration")
+
+    st.write(
+        "Let's use Shor's algorithm to find the prime factors of 15. "
+        "The quantum circuit estimates a repeating pattern, and "
+        "classical mathematics uses that pattern to find the factors."
+    )
+
+    # =====================================
+    # 1. Understand the problem
+    # =====================================
+    st.subheader("1. The Problem")
+
+    col1, col2, col3 = st.columns(3)
+
+    col1.metric("Number to factor (N)", N)
+    col2.metric("Selected base (a)", BASE)
+    col3.metric("Total qubits", COUNTING_QUBITS + WORK_QUBITS)
+
+    st.markdown("**Our goal:**")
+
+    st.latex(r"15 = ? \times ?")
+
+    st.info(
+        "Shor's algorithm does not directly ask the quantum computer "
+        "to find 3 and 5. It first uses quantum computation to estimate "
+        "the period of a mathematical function."
+    )
+
+    # =====================================
+    # 2. Understand the period
+    # =====================================
+    st.subheader("2. Understand the Repeating Pattern")
+
+    st.write(
+        "Before running the quantum circuit, let's see the mathematical "
+        "pattern that Shor's algorithm wants to discover."
+    )
+
+    st.latex(r"f(x) = 2^x \bmod 15")
+
+    pattern = []
+
+    for x in range(8):
+        value = pow(BASE, x, N)
+
+        pattern.append({
+            "Exponent (x)": x,
+            "Calculation": f"2^{x} mod 15",
+            "Result": value
+        })
+
+    st.dataframe(
+        pd.DataFrame(pattern),
+        hide_index=True,
+        use_container_width=True
+    )
+
+    st.success(
+        "The results repeat: 1, 2, 4, 8, 1, 2, 4, 8. "
+        "The period is r = 4."
+    )
+
+    st.caption(
+        "The quantum circuit will estimate this period instead of "
+        "simply reading it from this table."
+    )
+
+    # =====================================
+    # 3. Simulation settings
+    # =====================================
+    st.subheader("3. Run the Quantum Simulation")
+
+    st.write(
+        "The circuit uses two groups of qubits to estimate the period."
+    )
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+        st.markdown("**Counting register**")
+        st.metric("Qubits", COUNTING_QUBITS)
+        st.caption("Stores phase information for period estimation.")
+
+    with col2:
+        st.markdown("**Work register**")
+        st.metric("Qubits", WORK_QUBITS)
+        st.caption("Performs modular multiplication.")
+
+    shots = st.select_slider(
+        "Number of measurement shots",
+        options=[1, 16, 64, 256, 1024],
+        value=256,
+        help="A shot means running the quantum circuit once."
+    )
+
+    with st.expander("Advanced simulation settings"):
+        seed = st.number_input(
+            "Simulator seed",
+            min_value=0,
+            max_value=2**31 - 1,
+            value=42,
+            step=1,
+            help=(
+                "Controls pseudorandom measurement sampling. "
+                "A fixed seed helps reproduce the same simulation."
+            )
+        )
+
+        st.caption(
+            "The seed does not change Shor's algorithm or select "
+            "the base number."
+        )
+
+    if st.button("Run Shor's Algorithm", type="primary",
+                 use_container_width=True):
+
         from .shor import simulate
 
-        with st.spinner("Simulating the quantum circuit…"):
+        with st.spinner("Running quantum simulation..."):
             circuit, simulation = simulate(shots, seed)
-        st.session_state["shor"] = ((shots, seed), str(circuit.draw(output="text", fold=95)), simulation)
-    binding, circuit_view, simulation = st.session_state.get("shor", (None, None, None))
-    if binding == (shots, seed):
-        st.subheader("Quantum circuit")
-        st.code(circuit_view, language=None)
-        st.subheader("Measurement histogram")
-        st.bar_chart(simulation["outcomes"], x="bits", y="count")
-        st.dataframe(simulation["outcomes"], hide_index=True, width="stretch")
-        recovered = simulation["recovered"]
-        if recovered:
-            first, second = recovered["factors"]
-            st.success(f"Measured {recovered['outcome']} gave order {recovered['order']} and factors {first} and {second}.")
-        else:
-            st.warning("These shots yielded no usable order. Try more shots or another seed.")
-    st.markdown(
-        "Phase estimation measures a fraction of the form *s/r*. Its reduced denominator is tested "
-        "by modular exponentiation. An even valid order lets the classical post-processing try two gcd calculations. "
-        "The circuit compiles four-bit modular permutations for this example and omits identity controls."
+
+        st.session_state["shor"] = {
+            "binding": (shots, seed),
+            "circuit": circuit,
+            "simulation": simulation
+        }
+
+    result = st.session_state.get("shor")
+
+    if result is None:
+        st.info("Click Run Shor's Algorithm to start the demonstration.")
+        return
+
+    if result["binding"] != (shots, seed):
+        st.info("Your settings have changed. Run the simulation again.")
+        return
+
+    simulation = result["simulation"]
+    outcomes = simulation.get("outcomes", [])
+
+    # =====================================
+    # 4. Quantum Circuit
+    # =====================================
+    import matplotlib.pyplot as plt
+
+    st.divider()
+    st.subheader("4. Quantum Circuit")
+
+    st.write(
+        "The circuit contains 8 qubits: 4 counting qubits "
+        "and 4 work qubits."
     )
-    st.markdown(
-        "A sufficiently capable quantum computer running Shor’s algorithm could factor RSA moduli "
-        "and undermine RSA signatures. This simulation factors the teaching integer 15. RSA-2048 is "
-        "far beyond this circuit. ML-DSA and SLH-DSA run on ordinary computers and their security "
-        "rests on cryptographic assumptions independent of this demonstration."
+
+    fig = result["circuit"].draw(
+        output="mpl",
+        fold=95
     )
+
+    st.pyplot(fig, use_container_width=True)
+    plt.close(fig)
+    # =====================================
+    # 5. Quantum Measurement Results
+    # =====================================
+    st.divider()
+    st.subheader("5. Quantum Measurement Results")
+
+    st.write(
+        "Each shot produces a binary measurement result. "
+        "The table shows its decimal value and how frequently it appeared."
+    )
+
+    if not outcomes:
+        st.warning("No measurement outcomes were returned.")
+        return
+
+    df = pd.DataFrame(outcomes)
+
+    # Convert binary measurement into decimal
+    df["Decimal (y)"] = df["bits"].apply(lambda bits: int(bits, 2))
+
+    # Display measurement chart
+    st.bar_chart(df, x="bits", y="count")
+
+    # Display measurement results
+    st.dataframe(
+        df[["bits", "Decimal (y)", "count"]],
+        hide_index=True,
+        use_container_width=True
+    )
+
+    st.caption(
+        f"Total measurements: {sum(row['count'] for row in outcomes)}"
+    )
+
+    # =====================================
+    # 6. Estimate the period
+    # =====================================
+    st.divider()
+    st.subheader("6. Estimate the Period")
+
+    st.write(
+        "The measurement gives a binary number. "
+        "We convert it into a decimal number and calculate its phase."
+    )
+
+    st.latex(r"\phi = \frac{y}{2^t}")
+
+    st.write(
+        "Here, y is the measured decimal value and t is the "
+        "number of counting qubits (4)."
+    )
+
+    st.latex(r"\phi \approx \frac{s}{r}")
+
+    st.write(
+        "Continued fractions approximate the phase as a fraction. "
+        "The denominator r is a candidate for the period."
+    )
+
+    phase_rows = []
+
+    for item in outcomes:
+        measured = int(item["bits"], 2)
+        order = item["denominator"]
+
+        valid = (
+            measured != 0
+            and order > 0
+            and pow(BASE, order, N) == 1
+        )
+
+        phase_rows.append({
+            "Measurement": item["bits"],
+            "Decimal (y)": measured,
+            "Phase": item["phase"],
+            "Candidate period (r)": order,
+            "Check": "Valid candidate" if valid else "Not useful"
+        })
+
+    st.dataframe(
+        pd.DataFrame(phase_rows),
+        hide_index=True,
+        use_container_width=True
+    )
+
+    st.info(
+        "A candidate period is useful when it satisfies "
+        "2^r mod 15 = 1. It may still need further checking "
+        "before factor recovery."
+    )
+
+    # =====================================
+    # 7. Classical factor recovery
+    # =====================================
+    st.divider()
+    st.subheader("7. Find the Factors Using Classical Mathematics")
+
+    recovered = simulation.get("recovered")
+
+    st.write(
+        "After estimating the period, we return to classical "
+        "mathematics to calculate the factors."
+    )
+
+    if recovered:
+        order = recovered["order"]
+        first, second = recovered["factors"]
+
+        midpoint = pow(BASE, order // 2, N)
+
+        left_gcd = gcd(midpoint - 1, N)
+        right_gcd = gcd(midpoint + 1, N)
+
+        st.success("A usable period was found!")
+
+        st.markdown("**Step 1: Check the period**")
+        st.latex(r"2^{" + str(order) + r"} \bmod 15 = 1")
+
+        st.markdown("**Step 2: Calculate the half power**")
+        st.latex(
+            rf"2^{{{order}/2}} \bmod 15 = {midpoint}"
+        )
+
+        st.markdown("**Step 3: Calculate the GCD**")
+
+        st.latex(
+            rf"\gcd({midpoint}-1,15) = {left_gcd}"
+        )
+
+        st.latex(
+            rf"\gcd({midpoint}+1,15) = {right_gcd}"
+        )
+
+        st.markdown("**Final result**")
+
+        col1, col2, col3 = st.columns(3)
+
+        col1.metric("Estimated period (r)", order)
+        col2.metric("First factor", first)
+        col3.metric("Second factor", second)
+
+        st.success(f"15 = {first} × {second}")
+
+        st.caption(
+            f"Successful measurement: {recovered['outcome']}"
+        )
+
+    else:
+        st.warning(
+            "The current measurement results did not produce "
+            "a usable period for factor recovery. Try increasing "
+            "the number of shots or running with another seed."
+        )
+
+    # =====================================
+    # 8. Summary and limitations
+    # =====================================
+    st.divider()
+    st.subheader("8. What Did We Demonstrate?")
+
+    st.markdown("""
+    1. **Superposition:** Hadamard gates prepare the counting register.
+    2. **Modular exponentiation:** Controlled operations calculate powers of 2 modulo 15.
+    3. **Quantum phase estimation:** The inverse QFT helps extract phase information.
+    4. **Measurement:** The circuit produces binary measurement results.
+    5. **Classical post-processing:** Continued fractions estimate the period.
+    6. **Factor recovery:** The classical GCD calculation finds the factors.
+    """)
+
+    st.info(
+        "This is a small Shor's algorithm demonstration for N = 15. "
+        "Qiskit Aer simulates the quantum circuit on a classical "
+        "computer. It demonstrates the algorithm's basic idea, "
+        "not the breaking of real RSA-2048 keys."
+    )
+
+
 
 
 def information_page(store, limits):
