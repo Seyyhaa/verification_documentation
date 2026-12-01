@@ -23,7 +23,7 @@ SLH = "SLH-DSA-SHA2-128s"
 PSS = padding.PSS(mgf=padding.MGF1(hashes.SHA256()), salt_length=32)
 MAX_PACKAGE = 64 * 1024
 
-
+# Purpose: Store information about each algorithm.
 @dataclass(frozen=True)
 class Algorithm:
     configuration: str
@@ -31,14 +31,14 @@ class Algorithm:
     signature_bytes: int
     backend: str
 
-
+# Purpose: Store the configuration of all three algorithms.
 ALGORITHMS = {
     RSA: Algorithm("RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt", "DER SubjectPublicKeyInfo", 256, "OpenSSL via cryptography"),
     ML: Algorithm("FIPS 204 pure; empty context", "DER SubjectPublicKeyInfo", 2420, "OpenSSL via cryptography"),
     SLH: Algorithm("FIPS 205 pure; empty context", "FIPS 205 raw", 7856, "pqcrypto (Backbone Rust)"),
 }
 
-
+# Purpose: Get the versions of the cryptographic libraries.
 def backend_versions():
     return {
         "openssl": openssl.openssl_version_text(),
@@ -46,11 +46,11 @@ def backend_versions():
         "pqcrypto": version("pqcrypto"),
     }
 
-
+# Purpose: Calculate a unique fingerprint from the public key bytes.
 def fingerprint(public):
     return hashlib.sha256(public).hexdigest()
 
-
+# Purpose: Generate a private and public key pair.
 def generate(algorithm):
     ALGORITHMS[algorithm]
     if algorithm == SLH:
@@ -60,16 +60,17 @@ def generate(algorithm):
         rsa.generate_private_key(public_exponent=65537, key_size=2048)
         if algorithm == RSA else mldsa.MLDSA44PrivateKey.generate()
     )
-    private = key.private_bytes(
-        serialization.Encoding.DER, serialization.PrivateFormat.PKCS8, serialization.NoEncryption()
-    )
-    return private, public_bytes(key.public_key())
+    return private_bytes(key), public_bytes(key.public_key())
 
+# Purpose: Convert a private key object into bytes using DER PKCS#8 encoding.
+def private_bytes(key):
+    return key.private_bytes(serialization.Encoding.DER, serialization.PrivateFormat.PKCS8, serialization.NoEncryption())
 
+# Purpose: Convert a public key object into bytes using DER SubjectPublicKeyInfo encoding.
 def public_bytes(key):
     return key.public_bytes(serialization.Encoding.DER, serialization.PublicFormat.SubjectPublicKeyInfo)
 
-
+# Purpose: Load a public key from bytes and verify that it matches the selected algorithm.
 def load_public(algorithm, encoded):
     ALGORITHMS[algorithm]
     if algorithm == SLH:
@@ -85,7 +86,7 @@ def load_public(algorithm, encoded):
         raise ValueError("Public key does not match the selected algorithm or encoding.")
     return key
 
-
+# Purpose: Load a private key from bytes and verify that it matches the selected algorithm.
 def load_private(algorithm, encoded):
     ALGORITHMS[algorithm]
     if algorithm == SLH:
@@ -99,7 +100,7 @@ def load_private(algorithm, encoded):
         raise ValueError("Private key does not match the selected algorithm.")
     return key
 
-
+# Purpose: Sign the supplied data with the selected algorithm and private key.
 def sign(algorithm, key, data):
     if algorithm == RSA:
         return key.sign(data, PSS, hashes.SHA256())
@@ -109,7 +110,7 @@ def sign(algorithm, key, data):
         return bytes(key.sign(data))
     raise InputError("Unsupported signature algorithm.")
 
-
+# Purpose: Verify the signature of the supplied data with the selected algorithm and public key.
 def verify(algorithm, key, data, signature):
     if len(signature) != ALGORITHMS[algorithm].signature_bytes:
         return False
@@ -124,13 +125,14 @@ def verify(algorithm, key, data, signature):
         return False
     return True
 
-
+# Purpose: Store the information needed for a detached digital signature.
 @dataclass(frozen=True)
 class Detached:
     algorithm: str
     key_id: str
     signature: bytes
 
+    # Purpose: Package the detached signature and related information into a JSON object.
     def package(self, data):
         return json.dumps(
             {
@@ -144,7 +146,7 @@ class Detached:
             }, indent=2,
         ).encode("utf-8")
 
-
+# Purpose: Parse a JSON signature package and return the detached signature object.
 def parse_package(data):
     if len(data) > MAX_PACKAGE:
         raise InputError("Signature package exceeds 64 KiB.")
@@ -167,7 +169,7 @@ def parse_package(data):
         raise InputError("Malformed signature package.") from exc
     return raw_signature(algorithm, key_id, signature)
 
-
+# Purpose: Ensure that the fields in the signature package are unique and return them as a dictionary.
 def unique_fields(pairs):
     result = {}
     for key, value in pairs:
@@ -176,7 +178,7 @@ def unique_fields(pairs):
         result[key] = value
     return result
 
-
+# Purpose: Create a detached signature object from the supplied algorithm, key ID, and raw signature bytes.
 def raw_signature(algorithm, key_id, signature):
     if not isinstance(algorithm, str) or algorithm not in ALGORITHMS or not isinstance(key_id, str) or re.fullmatch(r"[a-f0-9]{64}", key_id) is None:
         raise InputError("Select a supported algorithm and public key.")
