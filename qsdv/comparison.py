@@ -18,7 +18,7 @@ MAX_IMAGE_PIXELS = 40_000_000
 MAX_TEXT_CHANGES = 600
 PIXEL_TILE = 48
 
-
+# Purpose: Open a PDF file, validate its structure and content, and return a pymupdf document object.
 def open_pdf(path, max_pages):
     with path.open("rb") as tail:
         tail.seek(max(0, path.stat().st_size - 1024))
@@ -53,13 +53,19 @@ def open_pdf(path, max_pages):
 
 @dataclass
 class Page:
+    # This class stores information extracted from one PDF page.
+    # image : Rendered page image
+    # words : Word positions on the page
+    # tokens : Extracted words in reading order
+    # digest : Page image size, image hash, and text tokens
+    # thumbnail : Small grayscale image used for page similarity
     image: Image.Image
     words: list
     tokens: list
     digest: tuple
     thumbnail: tuple
 
-
+# Purpose: Render a PDF page to an image, extract its text and word positions, and return a Page object with the results.
 def get_page(page, timings):
     started = perf_counter_ns()
     scale = min(1.5, MAX_SIDE / max(page.rect.width, page.rect.height))
