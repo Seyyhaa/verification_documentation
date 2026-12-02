@@ -42,56 +42,82 @@ SECTION_HINTS = {
 }
 
 CUSTOM_CSS = """
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
+html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stSidebar"],
+[data-testid="stMarkdownContainer"], [data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li, [data-testid="stText"],
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p,
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] p,
+[data-testid="stMetricValue"], [data-testid="stMetricDelta"],
+[data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] p,
+[data-testid="stAlert"] *,
+h1, h2, h3, h4, button, input, select, textarea,
+[data-testid="stRadioOption"] p, button[data-baseweb="tab"],
+[data-baseweb="select"] * {
+    font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+}
+code, pre, [data-testid="stCode"], [data-testid="stCode"] * {
+    font-family: 'JetBrains Mono', Consolas, monospace !important;
+}
+[data-testid="stAppViewContainer"] {
+    background-color: #f4f5f7;
+    color: #141625;
+}
 .block-container {
-    padding-top: 3.2rem;
+    padding-top: 2.2rem;
     padding-bottom: 2.5rem;
     max-width: 1180px;
 }
-.qsdv-hero {
-    background: linear-gradient(135deg, #0b3b3c 0%, #007d71 65%, #129688 100%);
-    color: #ffffff;
-    padding: 1.35rem 1.65rem;
-    border-radius: 14px;
-    margin-bottom: 1.2rem;
-    box-shadow: 0 8px 24px rgba(0, 82, 74, 0.14);
+/* Clean minimal page topbar matching BookNest header */
+.qsdv-topbar {
+    padding: 0.25rem 0.1rem 0.9rem 0.1rem;
+    margin-bottom: 0.35rem;
 }
-.qsdv-hero h1 {
+.qsdv-topbar h1 {
     margin: 0;
-    font-size: 1.75rem;
+    font-size: 1.85rem;
     font-weight: 700;
-    color: #ffffff;
-    line-height: 1.2;
+    color: #141625;
+    letter-spacing: -0.025em;
+    line-height: 1.18;
 }
-.qsdv-hero p {
-    margin: 0.45rem 0 0 0;
-    font-size: 0.96rem;
-    color: #e6f6f4;
+.qsdv-topbar p {
+    margin: 0.3rem 0 0 0;
+    font-size: 0.92rem;
+    color: #6b7280;
     line-height: 1.45;
+}
+h1, h2, h3 {
+    color: #141625 !important;
+    letter-spacing: -0.02em;
 }
 .qsdv-step-bar {
     display: flex;
-    gap: 0.6rem;
+    gap: 0.55rem;
     flex-wrap: wrap;
-    margin: 0.25rem 0 1rem 0;
+    margin: 0.1rem 0 1rem 0;
 }
 .qsdv-step-pill {
-    background: #eef5f5;
-    border: 1px solid #cce0de;
-    color: #192d40;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    color: #6b7280;
     border-radius: 999px;
-    padding: 0.32rem 0.78rem;
+    padding: 0.35rem 0.85rem;
     font-size: 0.82rem;
     font-weight: 600;
 }
 .qsdv-step-pill.active {
-    background: #007d71;
-    border-color: #007d71;
-    color: #ffffff;
+    background: #d6f56b;
+    border-color: #c5ea4b;
+    color: #141625;
+    font-weight: 700;
 }
 .qsdv-badge {
     display: inline-block;
-    padding: 0.18rem 0.58rem;
+    padding: 0.2rem 0.62rem;
     border-radius: 999px;
     font-size: 0.74rem;
     font-weight: 600;
@@ -99,44 +125,45 @@ CUSTOM_CSS = """
     margin-bottom: 0.25rem;
 }
 .badge-classical {
-    background: #e8eef8;
-    color: #204b86;
-    border: 1px solid #c9d8f0;
+    background: #eef2ff;
+    color: #1e293b;
+    border: 1px solid #dbe2f0;
 }
 .badge-pqc {
-    background: #e1f5f2;
-    color: #005c53;
-    border: 1px solid #b5e3dc;
+    background: #e9fa9e;
+    color: #141625;
+    border: 1px solid #d2ec66;
 }
 .badge-trusted {
-    background: #e3f6e8;
-    color: #146c2e;
-    border: 1px solid #b7e4c3;
+    background: #d6f56b;
+    color: #141625;
+    border: 1px solid #c2e84b;
 }
 .badge-untrusted {
-    background: #fff4e0;
-    color: #8a5300;
-    border: 1px solid #f5d69b;
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
 }
 .badge-failed {
-    background: #fdeaea;
-    color: #9e1c1c;
-    border: 1px solid #f5bcbc;
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
 }
 .badge-neutral {
-    background: #eef3f6;
-    color: #36495c;
-    border: 1px solid #d5dfe6;
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
 }
 .qsdv-legend {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
-    background: #eef3f6;
-    border: 1px solid #d8e1e8;
-    border-radius: 10px;
-    padding: 0.6rem 0.9rem;
-    font-size: 0.85rem;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 0.65rem 1rem;
+    font-size: 0.84rem;
+    color: #374151;
     margin: 0.5rem 0 0.9rem 0;
 }
 .qsdv-swatch-red {
@@ -144,7 +171,7 @@ CUSTOM_CSS = """
     width: 11px;
     height: 11px;
     border: 2px solid #df3525;
-    border-radius: 2px;
+    border-radius: 3px;
     margin-right: 6px;
     vertical-align: middle;
 }
@@ -152,33 +179,390 @@ CUSTOM_CSS = """
     display: inline-block;
     width: 11px;
     height: 11px;
-    border: 2px solid #007d71;
-    border-radius: 2px;
+    border: 2px solid #16a34a;
+    border-radius: 3px;
     margin-right: 6px;
     vertical-align: middle;
 }
 .qsdv-guide-box {
-    background: #f4f8f9;
-    border-left: 4px solid #007d71;
-    padding: 0.7rem 0.95rem;
-    border-radius: 0 8px 8px 0;
-    font-size: 0.88rem;
-    color: #192d40;
-    margin-bottom: 0.9rem;
-}
-.qsdv-sidebar-card {
     background: #ffffff;
-    border: 1px solid #dce5eb;
-    border-radius: 10px;
-    padding: 0.75rem 0.85rem;
-    font-size: 0.83rem;
-    margin-top: 0.5rem;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #c5ea4b;
+    padding: 0.72rem 1rem;
+    border-radius: 14px;
+    font-size: 0.87rem;
+    color: #374151;
+    margin-bottom: 0.95rem;
 }
+/* Pure white elevated cards matching BookNest panels */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #ffffff;
+    border: 1px solid #eceef2 !important;
+    border-radius: 18px !important;
+    box-shadow: 0 2px 8px rgba(20, 22, 37, 0.03);
+}
+/* File uploader dropzone */
+[data-testid="stFileUploaderDropzone"] {
+    background: #f9fafb;
+    border: 1.5px dashed #cbd5e1;
+    border-radius: 14px;
+    padding: 1rem;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+[data-testid="stFileUploaderDropzone"]:hover {
+    border-color: #a3d929;
+    background: #f8fee7;
+}
+[data-testid="stFileUploaderDropzone"] button {
+    border: 1px solid #d9f99d;
+    background: #d6f56b;
+    color: #141625;
+    border-radius: 10px;
+    font-weight: 600;
+}
+/* Buttons */
+.stButton > button[kind="primary"],
+button[data-testid="stBaseButton-primary"] {
+    background-color: #151726;
+    border-color: #151726;
+    color: #ffffff;
+    border-radius: 12px;
+    font-weight: 600;
+}
+.stButton > button[kind="primary"]:hover,
+button[data-testid="stBaseButton-primary"]:hover {
+    background-color: #252942;
+    border-color: #252942;
+    color: #d6f56b;
+}
+.stButton > button[kind="secondary"],
+button[data-testid="stBaseButton-secondary"],
+[data-testid="stDownloadButton"] button {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #141625;
+    border-radius: 12px;
+    font-weight: 500;
+}
+.stButton > button[kind="secondary"]:hover,
+button[data-testid="stBaseButton-secondary"]:hover,
+[data-testid="stDownloadButton"] button:hover {
+    border-color: #c5ea4b;
+    background-color: #f4fce3;
+    color: #141625;
+}
+/* Tabs */
+[data-baseweb="tab-list"] {
+    gap: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+button[data-baseweb="tab"] {
+    padding-bottom: 0.55rem;
+    font-weight: 500;
+    color: #6b7280;
+}
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: #141625;
+    font-weight: 700;
+}
+[data-baseweb="tab-highlight"] {
+    background-color: #151726;
+}
+/* Bento 4-column KPI cards: Lime -> White -> White -> Dark Navy */
 [data-testid="stMetric"] {
     background: #ffffff;
-    border: 1px solid #dce5eb;
+    border: 1px solid #eceef2;
+    border-radius: 18px;
+    padding: 0.95rem 1.05rem;
+    box-shadow: 0 2px 8px rgba(20, 22, 37, 0.03);
+}
+[data-testid="stMetricLabel"] p {
+    font-size: 0.8rem !important;
+    font-weight: 600 !important;
+    color: #6b7280 !important;
+}
+[data-testid="stMetricValue"] {
+    font-size: 1.65rem !important;
+    font-weight: 700 !important;
+    color: #141625 !important;
+    letter-spacing: -0.025em;
+}
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"]:nth-child(1) [data-testid="stMetric"] {
+    background: #d6f56b;
+    border-color: #c8ea56;
+}
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"]:nth-child(1) [data-testid="stMetricLabel"] p,
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"]:nth-child(1) [data-testid="stMetricValue"],
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"]:nth-child(1) [data-testid="stMetricDelta"] {
+    color: #141625 !important;
+}
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"]:nth-child(4) [data-testid="stMetric"] {
+    background: #151726;
+    border-color: #151726;
+}
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"]:nth-child(4) [data-testid="stMetricLabel"] p {
+    color: #a5acc4 !important;
+}
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"]:nth-child(4) [data-testid="stMetricValue"] {
+    color: #ffffff !important;
+}
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"]:nth-child(4) [data-testid="stMetricDelta"] {
+    color: #d6f56b !important;
+}
+/* Dark midnight sidebar matching BookNest */
+section[data-testid="stSidebar"] {
+    background: #151726;
+    border-right: 1px solid #23263d;
+}
+section[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+    padding-top: 1.2rem;
+}
+.qsdv-sidebar-brand {
+    padding: 0.2rem 0.35rem 0.6rem 0.35rem;
+    margin-bottom: 0.4rem;
+}
+.qsdv-sidebar-brand-title {
+    font-size: 1.32rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+}
+.qsdv-sidebar-brand-title span {
+    color: #d6f56b;
+}
+.qsdv-sidebar-brand-sub {
+    font-size: 0.76rem;
+    color: #8f96b0;
+    margin-top: 0.22rem;
+}
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+    background: #1e2136;
+    border: 1px solid #2d314d;
     border-radius: 10px;
-    padding: 0.7rem 0.9rem;
+    padding: 0.38rem 0.6rem;
+    margin-bottom: 0.85rem;
+    text-align: center;
+}
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: #b4bad0 !important;
+    font-size: 0.74rem !important;
+}
+.qsdv-nav-heading {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #7c84a3;
+    margin: 0.25rem 0 0.45rem 0.3rem;
+}
+section[data-testid="stSidebar"] [data-testid="stSidebarCollapseButton"] button,
+section[data-testid="stSidebar"] [data-testid="stSidebarHeader"] button {
+    color: #cbd2e6 !important;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"],
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 0.3rem;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioOption"] {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0.62rem 0.85rem !important;
+    border-radius: 12px !important;
+    border: 1px solid transparent !important;
+    background: transparent !important;
+    transition: background-color 0.15s ease;
+    box-sizing: border-box;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioOption"]:hover {
+    background: #202338 !important;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioOption"] div:has(> [data-testid="stMarkdownContainer"]) > div:first-child {
+    display: none !important;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioOption"] p {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.65rem !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+    color: #cbd2e6 !important;
+    margin: 0 !important;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioOption"] p::before {
+    content: "";
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    background-color: currentColor;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > [data-selected="true"] [data-testid="stRadioOption"],
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:has([data-selected="true"]) [data-testid="stRadioOption"],
+section[data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"],
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:has(input:checked) [data-testid="stRadioOption"],
+section[data-testid="stSidebar"] [data-testid="stRadioOption"]:has(input:checked) {
+    background: #d6f56b !important;
+    border-color: #d6f56b !important;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > [data-selected="true"] [data-testid="stRadioOption"] p,
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:has([data-selected="true"]) [data-testid="stRadioOption"] p,
+section[data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"] p,
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:has(input:checked) [data-testid="stRadioOption"] p,
+section[data-testid="stSidebar"] [data-testid="stRadioOption"]:has(input:checked) p {
+    color: #141625 !important;
+    font-weight: 700 !important;
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:nth-child(1) [data-testid="stRadioOption"] p::before {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20h9'/%3E%3Cpath d='M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z'/%3E%3C/svg%3E");
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:nth-child(2) [data-testid="stRadioOption"] p::before {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E");
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:nth-child(3) [data-testid="stRadioOption"] p::before {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E");
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:nth-child(4) [data-testid="stRadioOption"] p::before {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M18 17V9'/%3E%3Cpath d='M13 17V5'/%3E%3Cpath d='M8 17v-3'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M18 17V9'/%3E%3Cpath d='M13 17V5'/%3E%3Cpath d='M8 17v-3'/%3E%3C/svg%3E");
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:nth-child(5) [data-testid="stRadioOption"] p::before {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='1.5'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(45 12 12)'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(-45 12 12)'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='1.5'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(45 12 12)'/%3E%3Cellipse cx='12' cy='12' rx='9' ry='3.5' transform='rotate(-45 12 12)'/%3E%3C/svg%3E");
+}
+section[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div:nth-child(6) [data-testid="stRadioOption"] p::before {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='7.5' cy='15.5' r='4.5'/%3E%3Cpath d='m21 2-9.6 9.6'/%3E%3Cpath d='m15.5 7.5 3 3L22 7l-3-3'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='7.5' cy='15.5' r='4.5'/%3E%3Cpath d='m21 2-9.6 9.6'/%3E%3Cpath d='m15.5 7.5 3 3L22 7l-3-3'/%3E%3C/svg%3E");
+}
+.qsdv-sidebar-card {
+    background: #1e2136;
+    border: 1px solid #2b2f4a;
+    border-radius: 14px;
+    padding: 0.82rem 0.9rem;
+    font-size: 0.81rem;
+    margin-top: 0.75rem;
+    color: #d1d6e8;
+}
+.qsdv-sidebar-card-title {
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 0.52rem;
+    font-size: 0.82rem;
+}
+.qsdv-stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+.qsdv-stat-tile {
+    background: #151726;
+    border: 1px solid #2c304a;
+    border-radius: 10px;
+    padding: 0.5rem 0.6rem;
+}
+.qsdv-stat-num {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #d6f56b;
+    line-height: 1.15;
+}
+.qsdv-stat-label {
+    font-size: 0.73rem;
+    color: #9ba3be;
+    margin-top: 0.14rem;
+}
+.qsdv-flow-row {
+    display: flex;
+    align-items: center;
+    gap: 0.52rem;
+    margin-bottom: 0.42rem;
+    color: #cbd2e6;
+}
+.qsdv-flow-row:last-child {
+    margin-bottom: 0;
+}
+.qsdv-flow-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: #d6f56b;
+    color: #141625;
+    font-size: 0.72rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+/* Responsive layout & overflow protection */
+[data-testid="stCode"] pre,
+[data-testid="stCode"] code {
+    white-space: pre-wrap !important;
+    word-break: break-all !important;
+    overflow-wrap: anywhere !important;
+}
+[data-testid="stDataFrame"],
+[data-testid="stVegaLiteChart"],
+[data-testid="stArrowVegaLiteChart"] {
+    max-width: 100% !important;
+    overflow-x: auto !important;
+}
+@media (max-width: 1024px) {
+    .block-container {
+        padding: 1.8rem 1.25rem 2.2rem 1.25rem !important;
+    }
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+        gap: 0.75rem !important;
+    }
+    [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(4)) > [data-testid="stColumn"] {
+        flex: 1 1 calc(50% - 0.75rem) !important;
+        min-width: 210px !important;
+    }
+    [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(3)) > [data-testid="stColumn"] {
+        flex: 1 1 250px !important;
+        min-width: 250px !important;
+    }
+    [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(2)) > [data-testid="stColumn"] {
+        flex: 1 1 280px !important;
+        min-width: 260px !important;
+    }
+}
+@media (max-width: 640px) {
+    .block-container {
+        padding: 1.35rem 0.85rem 2rem 0.85rem !important;
+    }
+    .qsdv-topbar h1 {
+        font-size: 1.45rem !important;
+    }
+    .qsdv-topbar p {
+        font-size: 0.85rem !important;
+    }
+    [data-testid="stMetricValue"] {
+        font-size: 1.35rem !important;
+    }
+    [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        flex: 1 1 100% !important;
+        min-width: 100% !important;
+    }
+    .qsdv-step-pill {
+        padding: 0.28rem 0.7rem;
+        font-size: 0.78rem;
+    }
+    .qsdv-legend {
+        flex-direction: column;
+        gap: 0.45rem;
+    }
+    section[data-testid="stSidebar"] {
+        max-width: 85vw;
+    }
 }
 </style>
 """
@@ -200,8 +584,6 @@ def section_header(title, subtitle, step_index=None):
             for idx, label in enumerate(steps)
         )
         st.markdown(f'<div class="qsdv-step-bar">{pills}</div>', unsafe_allow_html=True)
-    st.header(title)
-    st.caption(subtitle)
 
 
 def limits_text(limits):
@@ -605,12 +987,12 @@ def benchmark_page():
         left, right = st.columns(2)
         with left:
             st.subheader("Signing latency (ms)")
-            st.bar_chart(group, x="algorithm", y=["sign_median_ms", "sign_p95_ms"], stack=False)
+            st.bar_chart(group, x="algorithm", y=["sign_median_ms", "sign_p95_ms"], stack=False, color=["#151726", "#d6f56b"])
         with right:
             st.subheader("Verification latency (ms)")
-            st.bar_chart(group, x="algorithm", y=["verify_median_ms", "verify_p95_ms"], stack=False)
+            st.bar_chart(group, x="algorithm", y=["verify_median_ms", "verify_p95_ms"], stack=False, color=["#151726", "#d6f56b"])
         st.subheader("Artifact sizes (bytes)")
-        st.bar_chart(group, x="algorithm", y=["signature_bytes", "public_key_bytes"], stack=False)
+        st.bar_chart(group, x="algorithm", y=["signature_bytes", "public_key_bytes"], stack=False, color=["#151726", "#d6f56b"])
 
     stages = directory / "pdf_comparison.csv"
     with tab_pdf:
@@ -683,7 +1065,7 @@ def quantum_page():
             left, right = st.columns([1, 1])
             with left:
                 st.subheader("Measurement histogram")
-                st.bar_chart(simulation["outcomes"], x="bits", y="count")
+                st.bar_chart(simulation["outcomes"], x="bits", y="count", color="#151726")
             with right:
                 st.subheader("Phase & order interpretation")
                 st.dataframe(simulation["outcomes"], hide_index=True, width="stretch")
@@ -795,8 +1177,17 @@ def information_page(store, limits):
 
 
 def render_sidebar(limits, keys, originals):
+    st.sidebar.markdown(
+        """
+        <div class="qsdv-sidebar-brand">
+            <div class="qsdv-sidebar-brand-title">Quantum<span>Safe</span></div>
+            <div class="qsdv-sidebar-brand-sub">Document verification &amp; audit</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
     st.sidebar.caption(limits_text(limits))
-    st.sidebar.markdown("### Workspace")
+    st.sidebar.markdown('<div class="qsdv-nav-heading">Workspace</div>', unsafe_allow_html=True)
     page = st.sidebar.radio("Workspace", SECTIONS, label_visibility="collapsed")
 
     all_keys = keys.list()
@@ -805,15 +1196,23 @@ def render_sidebar(limits, keys, originals):
     st.sidebar.markdown(
         f"""
         <div class="qsdv-sidebar-card">
-            <strong>Local State</strong><br/>
-            Registered keys: <strong>{len(all_keys)}</strong> ({trusted_count} trusted)<br/>
-            Saved originals: <strong>{saved_count}</strong>
+            <div class="qsdv-sidebar-card-title">Local state</div>
+            <div class="qsdv-stat-grid">
+                <div class="qsdv-stat-tile">
+                    <div class="qsdv-stat-num">{len(all_keys)}</div>
+                    <div class="qsdv-stat-label">Keys ({trusted_count} trusted)</div>
+                </div>
+                <div class="qsdv-stat-tile">
+                    <div class="qsdv-stat-num">{saved_count}</div>
+                    <div class="qsdv-stat-label">Saved originals</div>
+                </div>
+            </div>
         </div>
         <div class="qsdv-sidebar-card">
-            <strong>Recommended Flow</strong><br/>
-            1. <strong>Sign</strong> a PDF in <em>Sign Document</em><br/>
-            2. <strong>Trust</strong> its fingerprint in <em>Project Information</em><br/>
-            3. <strong>Verify</strong> &amp; <strong>Compare</strong> edited copies
+            <div class="qsdv-sidebar-card-title">Recommended flow</div>
+            <div class="qsdv-flow-row"><span class="qsdv-flow-num">1</span><span><strong>Sign</strong> PDF in <em>Sign Document</em></span></div>
+            <div class="qsdv-flow-row"><span class="qsdv-flow-num">2</span><span><strong>Trust</strong> key in <em>Project Information</em></span></div>
+            <div class="qsdv-flow-row"><span class="qsdv-flow-num">3</span><span><strong>Verify</strong> &amp; <strong>Compare</strong> copies</span></div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -837,8 +1236,8 @@ def main():
 
     st.markdown(
         f"""
-        <div class="qsdv-hero">
-            <h1>Quantum-Safe Document Verifier</h1>
+        <div class="qsdv-topbar">
+            <h1>{page}</h1>
             <p>{SECTION_HINTS[page]}</p>
         </div>
         """,
