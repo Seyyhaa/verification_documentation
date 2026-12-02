@@ -127,7 +127,7 @@ class KeyStore:
         if not valid:
             return Verification(
                 "failed",
-                "Signature verification failed. The document may have been changed, or the signature or public key may be incorrect."
+                "Verification failed. The document may have been changed, or the signature or public key may be incorrect."
             )
         if not trusted:
             return Verification("untrusted", "Signature is cryptographically valid. The key is untrusted.")

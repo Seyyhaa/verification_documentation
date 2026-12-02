@@ -7,8 +7,7 @@ showEmailPrompt = false
 gatherUsageStats = false
 
 [theme]
-primaryColor = "#007D71"
-backgroundColor = "#F9FBFC"
-secondaryBackgroundColor = "#EEF3F6"
-textColor = "#192D40"
-
+primaryColor = "#151726"
+backgroundColor = "#F4F5F7"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#141625"
