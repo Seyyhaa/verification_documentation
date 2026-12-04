@@ -1,11 +1,8 @@
 """Internal worker entry point. Install memory limits before importing the PDF parser."""
 import json
 import os
-import sys
-import win32api
-import win32job
-
 from pathlib import Path
+import sys
 from qsdv.comparison import analyze, open_pdf
 from qsdv.limits import InputError, ProcessingError
 
@@ -14,6 +11,8 @@ MEMORY = 512 * 1024**2
 
 def bound_resources():
     if os.name == "nt":
+        import win32api
+        import win32job
 
         job = win32job.CreateJobObject(None, "")
         info = win32job.QueryInformationJobObject(job, win32job.JobObjectExtendedLimitInformation)
@@ -26,8 +25,6 @@ def bound_resources():
         win32job.AssignProcessToJobObject(job, win32api.GetCurrentProcess())
         return job
 
-<<<<<<< HEAD
-=======
     import resource
 
     limits = [(resource.RLIMIT_CPU, 45)]
@@ -41,7 +38,6 @@ def bound_resources():
         except (ValueError, OSError):
             pass
     return None
->>>>>>> 4a2f4b50d2f4552dfd6889470f06933fca719f7a
 
 def main(root, max_pages):
     job = bound_resources()
