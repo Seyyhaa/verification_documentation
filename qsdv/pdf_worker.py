@@ -26,6 +26,22 @@ def bound_resources():
         win32job.AssignProcessToJobObject(job, win32api.GetCurrentProcess())
         return job
 
+<<<<<<< HEAD
+=======
+    import resource
+
+    limits = [(resource.RLIMIT_CPU, 45)]
+    if sys.platform != "darwin":   # macOS does not enforce RLIMIT_AS
+        limits.insert(0, (resource.RLIMIT_AS, MEMORY))
+    for kind, maximum in limits:
+        try:
+            _, existing_hard = resource.getrlimit(kind)
+            limit = maximum if existing_hard == resource.RLIM_INFINITY else min(maximum, existing_hard)
+            resource.setrlimit(kind, (limit, limit))
+        except (ValueError, OSError):
+            pass
+    return None
+>>>>>>> 4a2f4b50d2f4552dfd6889470f06933fca719f7a
 
 def main(root, max_pages):
     job = bound_resources()
