@@ -4,16 +4,15 @@ import binascii
 import hashlib
 import json
 import re
+
 from dataclasses import dataclass
 from importlib.metadata import version
-
 from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.backends.openssl.backend import backend as openssl
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import mldsa, padding, rsa
 from pqcrypto import InvalidSignatureError
 from pqcrypto.sign import slh_dsa_sha2_128s as slh
-
 from .limits import InputError
 
 

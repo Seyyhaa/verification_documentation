@@ -1,7 +1,6 @@
 import os
 from dataclasses import dataclass
 
-
 class InputError(ValueError):
     """The supplied data cannot be processed under the application's input rules."""
 

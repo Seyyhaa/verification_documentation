@@ -2,13 +2,12 @@
 import hashlib
 import io
 import math
+import pymupdf
+
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 from time import perf_counter_ns
-
-import pymupdf
 from PIL import Image, ImageChops, ImageDraw
-
 from .limits import InputError, ProcessingError
 
 
