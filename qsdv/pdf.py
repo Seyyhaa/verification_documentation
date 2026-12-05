@@ -1,15 +1,14 @@
 """Run native PDF parsing and comparison in a resource-limited worker."""
 import json
 import os
-from pathlib import Path
 import subprocess
 import sys
 import tempfile
+
+from pathlib import Path
 from dataclasses import dataclass
 from threading import BoundedSemaphore
-
 from .limits import InputError, ProcessingError
-
 
 WORKER = Path(__file__).with_name("pdf_worker.py")
 REPORT_LIMIT = 24 * 1024**2

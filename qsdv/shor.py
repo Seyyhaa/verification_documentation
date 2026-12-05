@@ -1,20 +1,21 @@
 """Executable, example-specific Qiskit Aer order finding for 2 modulo 15."""
+import sys
+import numpy as np
 import json
+
 from fractions import Fraction
 from math import gcd
-
 from qiskit import QuantumCircuit, transpile
 from qiskit.circuit.library import QFTGate, UnitaryGate
 from qiskit_aer import AerSimulator
-
+from qiskit import QuantumCircuit
+from qiskit.circuit.library import UnitaryGate, QFTGate
 
 N, BASE, PHASE_BITS = 15, 2, 4
 
 
 def circuit():
-    import numpy as np
-    from qiskit import QuantumCircuit
-    from qiskit.circuit.library import UnitaryGate, QFTGate
+
 
     # =====================================
     # 1. Create quantum registers
@@ -148,7 +149,6 @@ def simulate(shots=256, seed=42):
 
 
 if __name__ == "__main__":
-    import sys
 
     sys.stdout.reconfigure(encoding="utf-8")
     demonstration, results = simulate()

@@ -6,6 +6,8 @@ import csv
 import json
 import os
 import platform
+# import winreg
+import pymupdf
 
 from datetime import datetime, timezone
 from importlib.metadata import version
@@ -13,14 +15,10 @@ from math import ceil
 from pathlib import Path
 from statistics import median
 from time import perf_counter_ns
-
-from matplotlib.pylab import sample
-
 from . import signatures as sig
 from .limits import Limits
 from .pdf import compare_pdf, inspect_pdf
 from .samples import CORPUS, measurement_pdf
-
 
 # CSV columns for cryptographic benchmark results.
 # FIELDS = [
@@ -322,12 +320,17 @@ def summarize(rows):
 
 def cpu_name():
     """Get the CPU name of the current computer."""
+    import winreg
+
+    registry_path = (
+        r"HARDWARE\DESCRIPTION\System\CentralProcessor\0"
+    )
 
     operating_system = platform.system()
 
     # Get CPU name on Windows.
     if operating_system == "Windows":
-        import winreg
+        
 
         registry_path = (
             r"HARDWARE\DESCRIPTION\System\CentralProcessor\0"
@@ -528,7 +531,7 @@ def run(output, iterations=100, warmups=5, pdf_iterations=5):
 
             # Create a modified PDF by adding an annotation
             # to the first page.
-            import pymupdf
+            
 
             with pymupdf.open(
                 stream=original_data,

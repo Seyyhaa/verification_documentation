@@ -4,7 +4,8 @@ import json
 import os
 from pathlib import Path
 import sys
-
+from qsdv.comparison import analyze, open_pdf
+from qsdv.limits import InputError, ProcessingError
 
 MEMORY = 512 * 1024**2
 
@@ -65,7 +66,6 @@ def main(root, max_pages):
 
     # Isolated mode excludes the script directory from the import path.
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-
     from qsdv.comparison import analyze, open_pdf
     from qsdv.limits import InputError, ProcessingError
 

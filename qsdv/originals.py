@@ -1,7 +1,6 @@
 """Persistent document/version records backed by a trusted detached signature."""
 from pathlib import Path
 from uuid import uuid4
-
 from .keys import database
 from .limits import InputError
 from .pdf import inspect_pdf

@@ -1,11 +1,11 @@
 """Generate reproducible, synthetic PDFs for demonstrations and measurements."""
 import io
 import random
-from pathlib import Path
-
+import argparse
 import pymupdf
-from PIL import Image, ImageDraw
 
+from PIL import Image, ImageDraw
+from pathlib import Path
 
 def pdf(pages, scan=False, scan_edit=False, note=False, title="Course project"):
     encoded = None
@@ -146,7 +146,6 @@ def generate_samples(root):
 
 
 if __name__ == "__main__":
-    import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=Path("samples"))
