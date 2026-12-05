@@ -6,7 +6,6 @@ import csv
 import json
 import os
 import platform
-import winreg
 import pymupdf
 
 from datetime import datetime, timezone
@@ -231,7 +230,7 @@ def cpu_name():
 
     # Get CPU name on Windows.
     if operating_system == "Windows":
-        
+        import winreg
 
         registry_path = (
             r"HARDWARE\DESCRIPTION\System\CentralProcessor\0"
