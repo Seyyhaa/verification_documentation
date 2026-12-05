@@ -3,10 +3,9 @@ import json
 import os
 from pathlib import Path
 import sys
-from qsdv.comparison import analyze, open_pdf
-from qsdv.limits import InputError, ProcessingError
 
 MEMORY = 512 * 1024**2
+VIRTUAL_MEMORY = 2 * 1024**3
 
 
 def bound_resources():
@@ -29,7 +28,7 @@ def bound_resources():
 
     limits = [(resource.RLIMIT_CPU, 45)]
     if sys.platform != "darwin":   # macOS does not enforce RLIMIT_AS
-        limits.insert(0, (resource.RLIMIT_AS, MEMORY))
+        limits.insert(0, (resource.RLIMIT_AS, VIRTUAL_MEMORY))
     for kind, maximum in limits:
         try:
             _, existing_hard = resource.getrlimit(kind)
@@ -43,7 +42,8 @@ def main(root, max_pages):
     job = bound_resources()
     # Isolated mode excludes the script directory from the import path.
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
- 
+    from qsdv.comparison import analyze, open_pdf
+    from qsdv.limits import InputError, ProcessingError
 
     try:
         with open_pdf(root / "original.pdf", max_pages) as original:
