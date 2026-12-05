@@ -43,6 +43,7 @@ def main(root, max_pages):
     job = bound_resources()
     # Isolated mode excludes the script directory from the import path.
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+ 
 
     try:
         with open_pdf(root / "original.pdf", max_pages) as original:
