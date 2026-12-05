@@ -2927,7 +2927,7 @@ def benchmark_page():
         "Compare the speed and file sizes of different signature algorithms.",
     )
 
-    directory = ROOT / "benchmarks"
+    directory = ROOT / "benchmarks_final"
     raw_file = directory / "signatures.csv"
 
     if not raw_file.exists():
@@ -2960,7 +2960,7 @@ def benchmark_page():
 
     chosen = st.selectbox(
         "Choose PDF Size",
-        ["small", "medium", "near-limit"]
+        ["10KB", "100KB", "1MB", "10MB"]
     )
 
     group = frame[
@@ -3009,6 +3009,32 @@ def benchmark_page():
         f"{int(smallest_key['public_key_bytes']):,} B"
     )
 
+    # ======================================
+    # Additional Benchmark Metrics
+    # ======================================
+
+    fastest_keygen = group.loc[
+        group["keygen_median_ms"].idxmin()
+    ]
+
+    smallest_private_key = group.loc[
+        group["private_key_bytes"].idxmin()
+    ]
+
+    k1, k2 = st.columns(2)
+
+    k1.metric(
+        "Fastest Key Generation",
+        fastest_keygen["algorithm"],
+        f"{fastest_keygen['keygen_median_ms']:.3f} ms"
+    )
+
+    k2.metric(
+        "Smallest Private Key",
+        smallest_private_key["algorithm"],
+        f"{int(smallest_private_key['private_key_bytes']):,} B"
+    )
+
     tab_crypto, tab_pdf, tab_raw = st.tabs(
         [
             "Algorithm Comparison",
@@ -3031,8 +3057,10 @@ def benchmark_page():
             "sign_median_ms",
             "sign_p95_ms",
             "verify_median_ms",
-            "verify_p95_ms"
+            "verify_p95_ms",
+            "keygen_median_ms"
         ):
+            display[col] = display[col].round(3)
 
             display[col] = display[col].round(3)
 
@@ -3073,14 +3101,29 @@ def benchmark_page():
                 color=["#151726", "#d6f56b"]
             )
 
-        st.subheader("Signature and Public Key Sizes")
+        
+        st.subheader("Signature, Public Key and Private Key Sizes")
 
         st.bar_chart(
             group,
             x="algorithm",
-            y=["signature_bytes", "public_key_bytes"],
-            stack=False,
-            color=["#151726", "#d6f56b"]
+            y=["signature_bytes", "public_key_bytes", "private_key_bytes"],
+            stack=False
+        )
+
+        st.divider()
+
+
+        st.subheader("Key Generation Time")
+        st.caption(
+            "Shows the median time required to generate a public and private key pair. "
+            "Lower values mean faster key generation."
+        )
+
+        st.bar_chart(
+            group,
+            x="algorithm",
+            y="keygen_median_ms"
         )
 
     # ======================================

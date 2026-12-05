@@ -14,6 +14,8 @@ from pathlib import Path
 from statistics import median
 from time import perf_counter_ns
 
+from matplotlib.pylab import sample
+
 from . import signatures as sig
 from .limits import Limits
 from .pdf import compare_pdf, inspect_pdf
@@ -21,6 +23,21 @@ from .samples import CORPUS, measurement_pdf
 
 
 # CSV columns for cryptographic benchmark results.
+# FIELDS = [
+#     "document",
+#     "pdf_bytes",
+#     "pages",
+#     "algorithm",
+#     "configuration",
+#     "backend",
+#     "iteration",
+#     "signature_bytes",
+#     "public_key_bytes",
+#     "public_key_encoding",
+#     "sign_ns",
+#     "verify_ns",
+#     "status",
+# ]
 FIELDS = [
     "document",
     "pdf_bytes",
@@ -31,7 +48,9 @@ FIELDS = [
     "iteration",
     "signature_bytes",
     "public_key_bytes",
+    "private_key_bytes",
     "public_key_encoding",
+    "keygen_ns",
     "sign_ns",
     "verify_ns",
     "status",
@@ -39,13 +58,52 @@ FIELDS = [
 
 
 # Explain exactly what is included in cryptographic timing.
+# BOUNDARY = (
+#     "Measures each in-memory signing and verification call using "
+#     "perf_counter_ns. Includes Python/native dispatch and message processing. "
+#     "Excludes key generation, key serialization/loading, subprocess startup, "
+#     "disk I/O, PDF parsing, JSON/base64 packaging, and PDF comparison."
+# )
 BOUNDARY = (
-    "Measures each in-memory signing and verification call using "
-    "perf_counter_ns. Includes Python/native dispatch and message processing. "
-    "Excludes key generation, key serialization/loading, subprocess startup, "
-    "disk I/O, PDF parsing, JSON/base64 packaging, and PDF comparison."
+    "Measures key generation separately using 10 measured runs "
+    "and 2 warm-ups. Measures each in-memory signing and verification "
+    "call using perf_counter_ns. Includes Python/native dispatch and "
+    "message processing. Signing and verification exclude key generation, "
+    "key serialization/loading, subprocess startup, disk I/O, PDF parsing, "
+    "JSON/base64 packaging, and PDF comparison."
 )
 
+def measure_key_generation(algorithm, iterations=10, warmups=2):
+    """ Measure key-generation time separately from signing. """
+    # This measures key generation 10 times, after 2 warm-up runs.
+    #  It uses the median to reduce the effect of unusually slow runs.
+
+    times = []
+    private_key = None
+    public_key = None
+
+    for index in range(-warmups, iterations):
+        start_time = perf_counter_ns()
+
+        private_key, public_key = sig.generate(algorithm)
+        # # Measure key generation separately.
+        # keygen_result = measure_key_generation(algorithm)
+
+        # private_key = keygen_result["private_key"]
+        # public_key = keygen_result["public_key"]
+
+        # keygen_ns = keygen_result["median_ns"]
+
+        elapsed = perf_counter_ns() - start_time
+
+        if index >= 0:
+            times.append(elapsed)
+
+    return {
+        "median_ns": median(times),
+        "private_key": private_key,
+        "public_key": public_key,
+    }
 
 def measurements(documents, iterations, warmups, progress=print):
     """
@@ -58,7 +116,11 @@ def measurements(documents, iterations, warmups, progress=print):
     for algorithm, configuration in sig.ALGORITHMS.items():
 
         # Generate one key pair for this algorithm.
-        private_key, public_key = sig.generate(algorithm)
+        keygen_result = measure_key_generation(algorithm)
+
+        private_key = keygen_result["private_key"]
+        public_key = keygen_result["public_key"]
+        keygen_ns = keygen_result["median_ns"]
 
         # Load the keys so they can be used for signing and verification.
         signer = sig.load_private(algorithm, private_key)
@@ -134,11 +196,14 @@ def measurements(documents, iterations, warmups, progress=print):
                     "iteration": index + 1,
                     "signature_bytes": signature_size,
                     "public_key_bytes": len(public_key),
+                    "private_key_bytes": len(private_key),  # NEW
                     "public_key_encoding": configuration.public_encoding,
+                    "keygen_ns": keygen_ns,                 # NEW
                     "sign_ns": signing_time,
                     "verify_ns": verification_time,
                     "status": status,
                 }
+
 
 
 def summarize(rows):
@@ -152,6 +217,12 @@ def summarize(rows):
     - P95 signing and verification time
     - Signature and public key sizes
     """
+
+    # Convert numeric values safely.
+    def safe_number(value):
+        if value in (None, ""):
+            return None
+        return float(value)
 
     # Group results by algorithm and document.
     groups = {}
@@ -183,13 +254,27 @@ def summarize(rows):
             "document": document,
             "samples": len(successful_rows),
             "failures": len(group) - len(successful_rows),
-            "pdf_bytes": int(sample["pdf_bytes"]),
-            "pages": int(sample["pages"]),
+
+            "pdf_bytes": safe_number(sample["pdf_bytes"]),
+            "pages": safe_number(sample["pages"]),
+
             "signature_bytes": (
-                int(successful_rows[0]["signature_bytes"])
+                safe_number(successful_rows[0]["signature_bytes"])
                 if successful_rows else None
             ),
-            "public_key_bytes": int(sample["public_key_bytes"]),
+
+            "public_key_bytes": safe_number(sample["public_key_bytes"]),
+
+            "private_key_bytes": safe_number(
+                sample.get("private_key_bytes")
+            ),
+
+            "keygen_median_ms": (
+                safe_number(sample.get("keygen_ns")) / 1_000_000
+                if safe_number(sample.get("keygen_ns")) is not None
+                else None
+            ),
+
             "public_key_encoding": sample["public_key_encoding"],
             "backend": sample["backend"],
         }
@@ -198,11 +283,12 @@ def summarize(rows):
         for operation in ("sign", "verify"):
 
             times = sorted(
-                int(row[f"{operation}_ns"])
+                safe_number(row[f"{operation}_ns"])
                 for row in successful_rows
+                if safe_number(row.get(f"{operation}_ns")) is not None
             )
 
-            # Median is the middle execution time.
+            # Calculate median and P95.
             if times:
                 summary[f"{operation}_median_ms"] = (
                     median(times) / 1_000_000
@@ -215,13 +301,23 @@ def summarize(rows):
                     times[p95_index] / 1_000_000
                 )
 
+                # Calculate throughput (operations per second).
+                total_time = sum(times)
+
+                summary[f"{operation}_ops_per_second"] = (
+                    len(times) * 1_000_000_000 / total_time
+                    if total_time > 0 else None
+                )
+
             else:
                 summary[f"{operation}_median_ms"] = None
                 summary[f"{operation}_p95_ms"] = None
+                summary[f"{operation}_ops_per_second"] = None
 
         summaries.append(summary)
 
     return summaries
+
 
 
 def cpu_name():
@@ -276,10 +372,8 @@ def run(output, iterations=100, warmups=5, pdf_iterations=5):
     # Create the output folder if it does not exist.
     output.mkdir(parents=True, exist_ok=True)
 
-    # --------------------------------------------------
+    
     # 1. Prepare sample PDF documents
-    # --------------------------------------------------
-
     documents = []
 
     for name, (page_count, file_size) in CORPUS.items():
@@ -294,10 +388,8 @@ def run(output, iterations=100, warmups=5, pdf_iterations=5):
             (name, document_data, document_info)
         )
 
-    # --------------------------------------------------
+    
     # 2. Collect computer and software information
-    # --------------------------------------------------
-
     metadata = {
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
 
@@ -350,10 +442,7 @@ def run(output, iterations=100, warmups=5, pdf_iterations=5):
         ),
     }
 
-    # --------------------------------------------------
     # 3. Benchmark cryptographic signatures
-    # --------------------------------------------------
-
     signature_rows = []
 
     csv_path = output / "signatures.csv"
@@ -399,10 +488,8 @@ def run(output, iterations=100, warmups=5, pdf_iterations=5):
         encoding="utf-8"
     )
 
-    # --------------------------------------------------
+    
     # 4. Benchmark PDF comparison
-    # --------------------------------------------------
-
     print("Measuring PDF worker stages", flush=True)
 
     pdf_fields = [

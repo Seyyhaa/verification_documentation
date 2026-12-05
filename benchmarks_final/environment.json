@@ -1,0 +1,55 @@
+{
+  "timestamp_utc": "2026-12-04T10:40:18.437862+00:00",
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu": "arm",
+  "logical_cpu_count": 10,
+  "python": "3.12.16",
+  "backends": {
+    "openssl": "OpenSSL 4.0.3 29 Sep 2026",
+    "cryptography": "50.0.2",
+    "pqcrypto": "1.0.0"
+  },
+  "dependencies": {
+    "PyMuPDF": "2.1",
+    "Pillow": "13.0.0",
+    "qiskit": "2.6.2",
+    "qiskit-aer": "0.18.4",
+    "streamlit": "1.67.0"
+  },
+  "iterations": 100,
+  "warmups": 5,
+  "pdf_iterations": 5,
+  "crypto_boundary": "Measures key generation separately using 10 measured runs and 2 warm-ups. Measures each in-memory signing and verification call using perf_counter_ns. Includes Python/native dispatch and message processing. Signing and verification exclude key generation, key serialization/loading, subprocess startup, disk I/O, PDF parsing, JSON/base64 packaging, and PDF comparison.",
+  "percentile_rule": "Nearest rank, ceil(0.95 \u00d7 n).",
+  "parameters": {
+    "RSA-PSS-2048": "RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt",
+    "ML-DSA-44": "FIPS 204 pure; empty context",
+    "SLH-DSA-SHA2-128s": "FIPS 205 pure; empty context"
+  },
+  "documents": {
+    "10KB": {
+      "bytes": 10240,
+      "pages": 1,
+      "sha256": "fd35b1027b1d34a67dabbb1348567fbee04edf6e14bab6b4a30854ce263220bf"
+    },
+    "100KB": {
+      "bytes": 102400,
+      "pages": 1,
+      "sha256": "a4c36537401ef07ef06bc9cf0523371384b18359e8ff77a992ef293879285ef7"
+    },
+    "1MB": {
+      "bytes": 1048576,
+      "pages": 2,
+      "sha256": "ed71ff34902dd1cde35640f04a17fe880e345e83056d56e953b7a0ce2b6cc193"
+    },
+    "10MB": {
+      "bytes": 10485760,
+      "pages": 20,
+      "sha256": "398182c0a0e7ff437e4cbd5d9f774f20c242f78f79f0dbbc7813a7d2b29d8686"
+    }
+  },
+  "pdf_boundary": "Separate in-worker render, text extraction, comparison, and report stages. End-to-end includes worker startup, disk I/O and parsing. OCR was not performed.",
+  "signature_failures": 0,
+  "pdf_failures": 0
+}

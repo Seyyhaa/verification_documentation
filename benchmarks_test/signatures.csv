@@ -1,0 +1,25 @@
+document,pdf_bytes,pages,algorithm,configuration,backend,iteration,signature_bytes,public_key_bytes,private_key_bytes,public_key_encoding,keygen_ns,sign_ns,verify_ns,status
+10KB,10240,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,1,256,294,1217,DER SubjectPublicKeyInfo,20323208.5,298958,15875,ok
+10KB,10240,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,2,256,294,1217,DER SubjectPublicKeyInfo,20323208.5,317959,16250,ok
+100KB,102400,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,1,256,294,1217,DER SubjectPublicKeyInfo,20323208.5,331167,45292,ok
+100KB,102400,1,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,2,256,294,1217,DER SubjectPublicKeyInfo,20323208.5,356000,43959,ok
+1MB,1048576,2,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,1,256,294,1217,DER SubjectPublicKeyInfo,20323208.5,603083,316125,ok
+1MB,1048576,2,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,2,256,294,1217,DER SubjectPublicKeyInfo,20323208.5,648000,391541,ok
+10MB,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,1,256,294,1217,DER SubjectPublicKeyInfo,20323208.5,3579541,3149042,ok
+10MB,10485760,20,RSA-PSS-2048,RSA-2048; SHA-256; MGF1-SHA-256; 32-byte salt,OpenSSL via cryptography,2,256,294,1217,DER SubjectPublicKeyInfo,20323208.5,3461625,3315334,ok
+10KB,10240,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,1,2420,1334,54,DER SubjectPublicKeyInfo,44229.5,152791,52500,ok
+10KB,10240,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,2,2420,1334,54,DER SubjectPublicKeyInfo,44229.5,93834,51875,ok
+100KB,102400,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,1,2420,1334,54,DER SubjectPublicKeyInfo,44229.5,172958,131583,ok
+100KB,102400,1,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,2,2420,1334,54,DER SubjectPublicKeyInfo,44229.5,254625,130708,ok
+1MB,1048576,2,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,1,2420,1334,54,DER SubjectPublicKeyInfo,44229.5,992791,1051416,ok
+1MB,1048576,2,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,2,2420,1334,54,DER SubjectPublicKeyInfo,44229.5,1116750,946459,ok
+10MB,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,1,2420,1334,54,DER SubjectPublicKeyInfo,44229.5,9685750,10186791,ok
+10MB,10485760,20,ML-DSA-44,FIPS 204 pure; empty context,OpenSSL via cryptography,2,2420,1334,54,DER SubjectPublicKeyInfo,44229.5,9791083,9369625,ok
+10KB,10240,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),1,7856,32,64,FIPS 205 raw,14270937.0,110252291,121500,ok
+10KB,10240,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),2,7856,32,64,FIPS 205 raw,14270937.0,116416083,138792,ok
+100KB,102400,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),1,7856,32,64,FIPS 205 raw,14270937.0,117049333,155542,ok
+100KB,102400,1,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),2,7856,32,64,FIPS 205 raw,14270937.0,114259750,156000,ok
+1MB,1048576,2,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),1,7856,32,64,FIPS 205 raw,14270937.0,115502542,519959,ok
+1MB,1048576,2,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),2,7856,32,64,FIPS 205 raw,14270937.0,112147167,502625,ok
+10MB,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),1,7856,32,64,FIPS 205 raw,14270937.0,117199417,3986458,ok
+10MB,10485760,20,SLH-DSA-SHA2-128s,FIPS 205 pure; empty context,pqcrypto (Backbone Rust),2,7856,32,64,FIPS 205 raw,14270937.0,118060708,3960833,ok
