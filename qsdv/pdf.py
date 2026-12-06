@@ -37,7 +37,11 @@ def _invoke(data, limits, candidate):
                 (root / "candidate.pdf").write_bytes(candidate)
             subprocess.run(
                 [sys.executable, "-I", str(WORKER), str(root), str(limits.pages)],
-                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=WALL_SECONDS, check=True,
+                stdout=subprocess.DEVNULL,
+                # stderr=subprocess.DEVNULL, change to->
+                stderr=subprocess.PIPE,
+                timeout=WALL_SECONDS,
+                check=True,
             )
             result = json.loads((root / "result.json").read_bytes())
             if result.get("error"):
@@ -54,9 +58,23 @@ def _invoke(data, limits, candidate):
                 result["previews"] = [path.read_bytes() for path in previews]
             return result
     except subprocess.TimeoutExpired as exc:
-        raise ProcessingError("PDF processing exceeded the 50-second time limit.") from exc
+        raise ProcessingError(
+            "PDF processing exceeded the 50-second time limit."
+        ) from exc
+
+    except subprocess.CalledProcessError as exc:
+        detail = (
+            exc.stderr.decode("utf-8", errors="replace")
+            if exc.stderr else "No error details returned."
+        )
+        raise ProcessingError(
+            f"PDF worker exited with code {exc.returncode}: {detail}"
+        ) from exc
+
     except (OSError, subprocess.SubprocessError, json.JSONDecodeError) as exc:
-        raise ProcessingError("The PDF worker could not complete within its resource limits.") from exc
+        raise ProcessingError(
+            f"The PDF worker could not complete: {exc}"
+        ) from exc
 
 
 @dataclass(frozen=True)

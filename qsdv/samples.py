@@ -56,25 +56,76 @@ def pad_to_size(data, size):
     raise ValueError("Requested target is too small for this sample PDF.")
 
 
+# def measurement_pdf(pages, target_bytes=None):
+#     """Populate larger fixtures with real deterministic image streams."""
+#     with pymupdf.open() as doc:
+#         for i in range(pages):
+#             page = doc.new_page(width=520, height=640)
+#             page.insert_text((40, 60), f"Benchmark document - page {i + 1}", fontsize=19)
+#             if target_bytes:
+#                 rng = random.Random(2026 + i)
+#                 edge = 310 if pages < 10 else 445
+#                 image = Image.frombytes("RGB", (edge, edge), rng.randbytes(edge * edge * 3))
+#                 buffer = io.BytesIO()
+#                 image.save(buffer, "JPEG", quality=95, subsampling=0)
+#                 page.insert_image(pymupdf.Rect(40, 112, 480, 552), stream=buffer.getvalue())
+#         document = doc.tobytes(deflate=True, no_new_id=True, use_objstms=0)
+#     return pad_to_size(document, target_bytes) if target_bytes else document
+
+
 def measurement_pdf(pages, target_bytes=None):
-    """Populate larger fixtures with real deterministic image streams."""
+    """Generate deterministic PDFs for benchmark measurements."""
     with pymupdf.open() as doc:
         for i in range(pages):
             page = doc.new_page(width=520, height=640)
-            page.insert_text((40, 60), f"Benchmark document - page {i + 1}", fontsize=19)
-            if target_bytes:
+            page.insert_text(
+                (40, 60),
+                f"Benchmark document - page {i + 1}",
+                fontsize=19
+            )
+
+            # Use image content only for larger PDF sizes.
+            if target_bytes and target_bytes >= 1024 * 1024:
                 rng = random.Random(2026 + i)
+
                 edge = 310 if pages < 10 else 445
-                image = Image.frombytes("RGB", (edge, edge), rng.randbytes(edge * edge * 3))
+
+                image = Image.frombytes(
+                    "RGB",
+                    (edge, edge),
+                    rng.randbytes(edge * edge * 3)
+                )
+
                 buffer = io.BytesIO()
-                image.save(buffer, "JPEG", quality=95, subsampling=0)
-                page.insert_image(pymupdf.Rect(40, 112, 480, 552), stream=buffer.getvalue())
-        document = doc.tobytes(deflate=True, no_new_id=True, use_objstms=0)
+                image.save(
+                    buffer,
+                    "JPEG",
+                    quality=95,
+                    subsampling=0
+                )
+
+                page.insert_image(
+                    pymupdf.Rect(40, 112, 480, 552),
+                    stream=buffer.getvalue()
+                )
+
+        document = doc.tobytes(
+            deflate=True,
+            no_new_id=True,
+            use_objstms=0
+        )
+
     return pad_to_size(document, target_bytes) if target_bytes else document
 
 
-CORPUS = {"small": (1, None), "medium": (8, 2 * 1024**2), "near-limit": (20, 10 * 1024**2)}
 
+# CORPUS = {"small": (1, None), "medium": (8, 2 * 1024**2), "near-limit": (20, 10 * 1024**2)}
+CORPUS = {
+    "10KB": (1, 10 * 1024),
+    "100KB": (1, 100 * 1024),
+    "1MB": (2, 1024 * 1024),
+    "10MB": (20, 10 * 1024 * 1024),
+}
 
 def generate_samples(root):
     root = Path(root)
