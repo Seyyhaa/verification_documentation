@@ -1,157 +1,261 @@
-"""Executable, example-specific Qiskit Aer order finding for 2 modulo 15."""
+
 import sys
-import numpy as np
 import json
+import numpy as np
 
 from fractions import Fraction
 from math import gcd
-from qiskit import QuantumCircuit, transpile
-from qiskit.circuit.library import QFTGate, UnitaryGate
-from qiskit_aer import AerSimulator
-from qiskit import QuantumCircuit
+
+from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister, transpile
 from qiskit.circuit.library import UnitaryGate, QFTGate
+from qiskit_aer import AerSimulator
 
-N, BASE, PHASE_BITS = 15, 2, 4
 
 
+# Parameters
+
+N = 15
+BASE = 2
+
+CONTROL_BITS = 8
+WORK_BITS = 4
+
+
+
+# 1. Build quantum circuit
 def circuit():
 
+    # Create 8 control qubits and 4 work qubits
+    control = QuantumRegister(CONTROL_BITS, "control")
+    work = QuantumRegister(WORK_BITS, "work")
+    classical = ClassicalRegister(CONTROL_BITS, "measure")
 
-    # =====================================
-    # 1. Create quantum registers
-    # =====================================
-    qc = QuantumCircuit(PHASE_BITS + 4, PHASE_BITS)
+    qc = QuantumCircuit(control, work, classical)
 
-    counting = list(range(PHASE_BITS))
-    work = list(range(PHASE_BITS, PHASE_BITS + 4))
+    if gcd(BASE, N) != 1:
+        raise ValueError("BASE and N must be coprime.")
 
-    # =====================================
-    # 2. Initialize the work register to 1
-    # =====================================
-    qc.x(work[0])
+    
+    # 2. Initialize work register to |1>
+    qc.x(work[WORK_BITS-1])
 
     qc.barrier()
 
-    # =====================================
+    
     # 3. Apply Hadamard gates
-    # =====================================
-    for qubit in counting:
+    for qubit in control:
         qc.h(qubit)
 
     qc.barrier()
 
-    # =====================================
+    
     # 4. Controlled modular exponentiation
-    # =====================================
-    for bit in counting:
+    for j in range(CONTROL_BITS):
 
-        # Calculate BASE^(2^bit) mod N
-        multiplier = pow(BASE, 2**bit, N)
+        # j = 0 connects to the bottom control wire.
+        control_qubit = control[CONTROL_BITS - 1 - j]
 
-        # Skip multiplication by 1
-        if multiplier == 1:
-            continue
+        # Calculate BASE^(2^j) mod N
+        multiplier = pow(BASE, 2**j, N)
 
-        # Create a reversible multiplication operation
-        matrix = np.zeros((16, 16))
+        # Create multiplication matrix
+        dimension = 2**WORK_BITS
+        matrix = np.zeros((dimension, dimension))
 
-        for value in range(16):
+        for value in range(dimension):
 
             if value < N:
                 new_value = (multiplier * value) % N
             else:
-                # Keep unused state |15> unchanged
                 new_value = value
 
             matrix[new_value, value] = 1
 
-        # Create the multiplication gate
+        # Create multiplication operation
         multiplication_gate = UnitaryGate(
             matrix,
-            label=f"Multiply by {multiplier} mod {N}"
+            label=f"U^{2**j}"
         )
 
-        # Make the multiplication gate controlled
+        # Make it a controlled operation
         controlled_gate = multiplication_gate.control()
 
-        # Connect one counting qubit to four work qubits
+        controlled_gate.label = f"U^{2**j}"
+
+        # Include EVERY controlled operation,
+        # even when multiplier = 1.
         qc.append(
             controlled_gate,
-            [bit, *work]
+            [control_qubit, *reversed(work)]
         )
 
     qc.barrier()
 
-    # =====================================
-    # 5. Apply inverse Quantum Fourier Transform
-    # =====================================
-    inverse_qft = QFTGate(PHASE_BITS).inverse()
+    
+    # 5. Apply inverse QFT
+    
+    inverse_qft = QFTGate(CONTROL_BITS).inverse()
 
-    qc.append(inverse_qft, counting)
+    qc.append(
+        inverse_qft,
+        list(reversed(control))
+    )
 
     qc.barrier()
 
-    # =====================================
-    # 6. Measure counting qubits
-    # =====================================
-    qc.measure(counting, range(PHASE_BITS))
+    
+    # 6. Measure control register
+    
+    for i in range(CONTROL_BITS):
+        qc.measure(
+            control[i],
+            classical[CONTROL_BITS - 1 - i]
+        )
 
     return qc
 
 
+
+# 7. Classical post-processing
+
 def interpret(counts):
+
     outcomes = []
     recovered = None
+
     for bits, count in sorted(counts.items()):
+
         if count <= 0:
             continue
-        measured = int(bits, 2)
-        phase = Fraction(measured, 2**PHASE_BITS).limit_denominator(N - 1)
+
+        # Convert measured bits to integer
+        measured = int(bits.replace(" ", ""), 2)
+
+        # Estimate phase
+        phase = Fraction(
+            measured,
+            2**CONTROL_BITS
+        )
+
+        # Estimate period
         order = phase.denominator
+
         factors = None
+
         if measured == 0:
+
             explanation = "Zero phase gives no order information."
+
         elif pow(BASE, order, N) != 1:
-            explanation = "Reduced denominator is not the order. Try another outcome."
-        elif order % 2:
-            explanation = "Odd order cannot be used for this gcd step."
+
+            explanation = "Estimated denominator is not a valid period."
+
+        elif order % 2 != 0:
+
+            explanation = "Estimated period is odd."
+
         else:
+
+            # Calculate BASE^(r/2) mod N
             midpoint = pow(BASE, order // 2, N)
-            candidates = sorted({gcd(midpoint - 1, N), gcd(midpoint + 1, N)} - {1, N})
-            if len(candidates) == 2 and candidates[0] * candidates[1] == N:
-                factors = candidates
-                recovered = {"order": order, "factors": factors, "outcome": bits}
-                explanation = f"gcd({midpoint}−1, {N}) and gcd({midpoint}+1, {N}) recover the factors."
+
+            if midpoint == N - 1:
+
+                explanation = (
+                    "BASE^(r/2) is equivalent to -1 modulo N."
+                )
+
             else:
-                explanation = "The gcd step did not return a nontrivial factor pair."
-        # outcomes.append({"bits": bits, "count": count, "phase": str(phase), "denominator": order,
-        #                  "explanation": explanation})
+
+                # Calculate factors using GCD
+                p = gcd(midpoint - 1, N)
+                q = gcd(midpoint + 1, N)
+
+                candidates = sorted({p, q} - {1, N})
+
+                if (len(candidates) == 2 and candidates[0] * candidates[1] == N):
+
+                    factors = candidates
+
+                    if recovered is None:
+                        recovered = {
+                            "order": order,
+                            "factors": factors,
+                            "outcome": bits
+                        }
+
+                    explanation = (
+                        f"GCD({midpoint}-1, {N}) = {p}; "
+                        f"GCD({midpoint}+1, {N}) = {q}."
+                    )
+
+                else:
+
+                    explanation = "GCD did not find two non-trivial factors."
+
         outcomes.append({
             "bits": bits,
             "measured_value": measured,
             "count": count,
             "phase": str(phase),
-            "denominator": order,
+            "estimated_order": order,
             "is_valid_order": (
-                measured != 0 and pow(BASE, order, N) == 1
+                measured != 0
+                and pow(BASE, order, N) == 1 and order % 2 == 0 and pow(BASE, order // 2, N) != N - 1
             ),
+            "factors": factors,
             "explanation": explanation
         })
-    return {"outcomes": outcomes, "recovered": recovered}
 
+    return {
+        "outcomes": outcomes,
+        "recovered": recovered
+    }
+
+
+
+# 8. Simulate circuit
 
 def simulate(shots=256, seed=42):
+
     qc = circuit()
-    aer = AerSimulator(method="statevector", max_parallel_threads=1)
-    compiled = transpile(qc, aer, optimization_level=1, seed_transpiler=seed)
-    counts = aer.run(compiled, shots=shots, seed_simulator=seed).result().get_counts()
+
+    simulator = AerSimulator(
+        method="statevector",
+        max_parallel_threads=1
+    )
+
+    compiled = transpile(
+        qc,
+        simulator,
+        optimization_level=1,
+        seed_transpiler=seed
+    )
+
+    counts = (
+        simulator.run(
+            compiled,
+            shots=shots,
+            seed_simulator=seed
+        )
+        .result()
+        .get_counts()
+    )
+
     return qc, interpret(counts)
 
+
+
+# 9. Run demonstration
 
 if __name__ == "__main__":
 
     sys.stdout.reconfigure(encoding="utf-8")
-    demonstration, results = simulate()
-    print(demonstration.draw(output="text", fold=100))
-    print(json.dumps(results, indent=2))
 
+    demonstration, results = simulate()
+
+    print("SHOR QUANTUM CIRCUIT")
+    print(demonstration.draw(output="text", fold=120))
+
+    print("\nCLASSICAL POST-PROCESSING")
+    print(json.dumps(results, indent=2))

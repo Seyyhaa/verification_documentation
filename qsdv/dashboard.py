@@ -16,7 +16,14 @@ from .originals import Originals, verify_reference
 from .pdf import compare_pdf, inspect_pdf
 from .benchmarks import summarize
 from math import gcd
-from .shor import simulate
+# from .shor import simulate
+from .shor import (
+    N,
+    BASE,
+    CONTROL_BITS,
+    WORK_BITS,
+    simulate
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -647,8 +654,6 @@ def download(label, data, filename, mime, key=None):
         key=key,
         on_click="ignore"
     )
-
-
 
 
 def generate_signing_key(store, algorithm):
@@ -1824,29 +1829,27 @@ def benchmark_page():
 # ==========================================
 
 
-
-
 def quantum_page():
 
-
-
-    N = 15
-    BASE = 2
-    COUNTING_QUBITS = 4
-    WORK_QUBITS = 4
+    COUNTING_QUBITS = CONTROL_BITS
+    WORK_QUBITS = WORK_BITS
 
     # =====================================
-    # Page Header
+    # 1. Page Header
     # =====================================
-    section_header(
-        "Quantum Demonstration",
-        "Learn how Shor's algorithm uses a quantum circuit to find "
-        "the factors of 15 and understand why this matters for RSA.",
+
+    st.title("Quantum Demonstration")
+
+    st.write(
+        "Explore how Shor's algorithm uses quantum computing "
+        "to find the factors of a number."
     )
 
     # =====================================
-    # 1. The Problem
+    # 2. The Problem
     # =====================================
+
+    st.divider()
     st.subheader("1. The Problem")
 
     col1, col2, col3 = st.columns(3)
@@ -1859,75 +1862,31 @@ def quantum_page():
     )
 
     st.write("**Our goal:**")
-    st.latex(r"15 = ? \times ?")
+    st.latex(rf"{N} = ? \times ?")
 
     st.info(
-        "Shor's algorithm does not directly find 3 and 5. "
-        "It first finds a repeating pattern using quantum computing. "
-        "Then classical mathematics uses that pattern to find the factors."
+        "Shor's algorithm estimates the period of modular "
+        "exponentiation using a quantum circuit. Classical "
+        "post-processing then uses the estimated period "
+        "to calculate the factors."
     )
 
     # =====================================
-    # 2. Understand the Repeating Pattern
+    # 3. Run Quantum Simulation
     # =====================================
+
     st.divider()
-    st.subheader("2. Understand the Repeating Pattern")
-
-    st.write(
-        "We repeatedly multiply the base number 2 and divide by 15. "
-        "We keep the remainder each time."
-    )
-
-    st.latex(r"f(x) = 2^x \bmod 15")
-
-    pattern = []
-
-    for x in range(8):
-
-        value = pow(BASE, x, N)
-
-        pattern.append({
-            "Exponent (x)": x,
-            "Calculation": f"2^{x} mod 15",
-            "Result": value
-        })
-
-    pattern_df = pd.DataFrame(pattern)
-
-    st.dataframe(
-        pattern_df,
-        hide_index=True,
-        width="stretch"
-    )
-
-    st.success(
-        "Look at the results: 1, 2, 4, 8, 1, 2, 4, 8. "
-        "The pattern repeats every 4 steps. Therefore, the period is r = 4."
-    )
-
-    st.caption(
-        "The quantum circuit will try to estimate this repeating pattern."
-    )
-
-    # =====================================
-    # 3. Run the Quantum Simulation
-    # =====================================
-    st.divider()
-    st.subheader("3. Run the Quantum Simulation")
+    st.subheader("2. Run the Quantum Simulation")
 
     col1, col2 = st.columns(2)
 
     with col1:
-        st.metric("Counting Qubits", COUNTING_QUBITS)
-        st.caption(
-            "Used to measure the phase information."
-        )
+        st.metric("Control Qubits", COUNTING_QUBITS)
+        st.caption("Used to estimate the phase.")
 
     with col2:
         st.metric("Work Qubits", WORK_QUBITS)
-        st.caption(
-            "Used to perform modular multiplication."
-        )
+        st.caption("Used for modular multiplication.")
 
     with st.container(border=True):
 
@@ -1936,7 +1895,7 @@ def quantum_page():
         with c_shots:
             shots = st.select_slider(
                 "Number of Measurements",
-                options=[1, 16, 64, 256, 1024],
+                options=[1, 16, 64, 256, 1024, 2048],
                 value=256
             )
 
@@ -1946,11 +1905,7 @@ def quantum_page():
                 min_value=0,
                 max_value=2**31 - 1,
                 value=42,
-                step=1,
-                help=(
-                    "The seed controls random measurement sampling. "
-                    "Using the same seed helps reproduce the same results."
-                )
+                step=1
             )
 
         run_sim = st.button(
@@ -1959,63 +1914,87 @@ def quantum_page():
             width="stretch"
         )
 
+    # =====================================
+    # 4. Call simulate() from shor.py
+    # =====================================
+
     if run_sim:
 
-        
+        with st.spinner("Running Shor's algorithm..."):
 
-        with st.spinner("Running the quantum simulation..."):
+            quantum_circuit, simulation = simulate(
+                shots=shots,
+                seed=seed
+            )
 
-            circuit, simulation = simulate(shots, seed)
-
-        st.session_state["shor_colored"] = {
-            "binding": (shots, seed),
-            "circuit": circuit,
-            "simulation": simulation
+        st.session_state["shor_ui"] = {
+            "circuit": quantum_circuit,
+            "simulation": simulation,
+            "shots": shots,
+            "seed": seed
         }
 
     # =====================================
-    # Get Simulation Results
+    # 5. Retrieve Results from shor.py
     # =====================================
-    result = st.session_state.get("shor_colored")
+
+    result = st.session_state.get("shor_ui")
 
     if result is None:
 
         st.info(
-            "Set the simulation options and click "
+            "Choose your simulation settings and click "
             "'Run Quantum Simulation' to see the results."
         )
 
         return
 
-    if result["binding"] != (shots, seed):
+    # Handle old session data
+    if "shots" not in result or "seed" not in result:
+
+        st.session_state.pop("shor_ui", None)
 
         st.info(
-            "The simulation settings have changed. "
-            "Run the simulation again to see updated results."
+            "Previous simulation results detected. "
+            "Please run the simulation again."
         )
 
         return
 
-    circuit = result["circuit"]
+    if (
+        result["shots"] != shots
+        or result["seed"] != seed
+    ):
+
+        st.info(
+            "Simulation settings have changed. "
+            "Please run the simulation again."
+        )
+
+        return
+
+    # Retrieve the returned values
+    quantum_circuit = result["circuit"]
     simulation = result["simulation"]
 
     outcomes = simulation.get("outcomes", [])
     recovered = simulation.get("recovered")
 
     # =====================================
-    # 4. Quantum Circuit
+    # 6. Display Quantum Circuit
     # =====================================
+
     st.divider()
-    st.subheader("4. Quantum Circuit")
+    st.subheader("3. Quantum Circuit")
 
     st.caption(
-        "This circuit performs the quantum operations used "
-        "to estimate the repeating period of 2^x mod 15."
+        "The circuit performs Hadamard gates, controlled "
+        "modular multiplication, inverse QFT and measurement."
     )
 
-    fig = circuit.draw(
+    fig = quantum_circuit.draw(
         output="mpl",
-        fold=95
+        fold=120
     )
 
     st.pyplot(
@@ -2026,14 +2005,15 @@ def quantum_page():
     plt.close(fig)
 
     # =====================================
-    # 5. Quantum Measurement Results
+    # 7. Display Measurement Results
     # =====================================
+
     st.divider()
-    st.subheader("5. Quantum Measurement Results")
+    st.subheader("4. Quantum Measurement Results")
 
     st.write(
-        "Each shot produces a binary result. "
-        "The table shows its decimal value and how many times it appeared."
+        "The following measurement results are returned "
+        "by the quantum simulation."
     )
 
     if not outcomes:
@@ -2041,106 +2021,75 @@ def quantum_page():
         st.warning("No measurement outcomes were returned.")
         return
 
-    df = pd.DataFrame(outcomes)
+    measurement_df = pd.DataFrame(outcomes)
 
-    # Convert binary measurement result to decimal
-    df["Decimal (y)"] = df["bits"].apply(
-        lambda bits: int(str(bits), 2)
+    st.markdown("**Measurement Counts**")
+
+    st.dataframe(
+        measurement_df[
+            ["bits", "measured_value", "count"]
+        ],
+        hide_index=True,
+        width="stretch"
     )
 
-    # Measurement chart and table
-    col_chart, col_table = st.columns(2)
+    st.markdown("**Measurement Chart**")
 
-    with col_chart:
+    chart_df = measurement_df.set_index("bits")["count"]
 
-        st.markdown("**Measurement Chart**")
+    st.bar_chart(
+        chart_df,
+        width="stretch"
+    )
 
-        chart_df = df.set_index("bits")["count"]
-
-        st.bar_chart(
-            chart_df,
-            width="stretch"
-        )
-
-    with col_table:
-
-        st.markdown("**Measurement Counts**")
-
-        st.dataframe(
-            df[["bits", "Decimal (y)", "count"]],
-            hide_index=True,
-            width="stretch"
-        )
-
-    total_measurements = int(df["count"].sum())
+    total_measurements = int(measurement_df["count"].sum())
 
     st.caption(
         f"Total measurements: {total_measurements}"
     )
 
     # =====================================
-    # 6. Estimate the Period
+    # 8. Display Period Estimation
     # =====================================
+
     st.divider()
-    st.subheader("6. Estimate the Period")
+    st.subheader("5. Period Estimation")
 
     st.write(
-        "After measurement, we get a decimal number called y. "
-        "We use it to calculate the phase."
+        "The measurement results are processed by the "
+        "interpret() function in shor.py."
     )
 
     st.latex(
-        r"\phi = \frac{y}{2^t}"
+        rf"\phi = \frac{{y}}{{2^{{{COUNTING_QUBITS}}}}}"
     )
 
     st.write(
-        f"Here, y is the decimal measurement result and "
-        f"t = {COUNTING_QUBITS} is the number of counting qubits."
+        "The phase and candidate period below are obtained "
+        "directly from the algorithm."
     )
-
-    st.write(
-        "Next, continued fractions help us estimate the phase as a fraction."
-    )
-
-    st.latex(
-        r"\phi \approx \frac{s}{r}"
-    )
-
-    st.write(
-        "The denominator r is a possible period. "
-        "We check whether it produces a repeating result."
-    )
-
-    st.markdown("**Period Estimation Results**")
 
     phase_rows = []
 
     for item in outcomes:
 
-        measured = int(str(item["bits"]), 2)
-
-        order = item.get("denominator")
-        phase = item.get("phase")
-
-        valid = (
-            measured != 0
-            and order is not None
-            and order > 0
-            and pow(BASE, int(order), N) == 1
-        )
-
         phase_rows.append({
+
             "Binary Result": item["bits"],
-            "Decimal (y)": measured,
-            "Phase": phase if phase is not None else "-",
-            "Candidate Period (r)": (
-                order if order is not None else "-"
-            ),
+
+            "Decimal (y)": item["measured_value"],
+
+            "Phase": item["phase"],
+
+            "Candidate Period (r)": item["estimated_order"],
+
             "Check": (
                 "Valid Candidate"
-                if valid
+                if item["is_valid_order"]
                 else "Not Useful"
-            )
+            ),
+
+            "Explanation": item["explanation"]
         })
 
     phase_df = pd.DataFrame(phase_rows)
@@ -2151,129 +2100,73 @@ def quantum_page():
         width="stretch"
     )
 
-    st.caption(
-        "A useful candidate must satisfy 2^r mod 15 = 1."
-    )
+    # =====================================
+    # 9. Display Factorization Results
+    # =====================================
 
-    # =====================================
-    # 7. Find the Factors Using Classical Mathematics
-    # =====================================
     st.divider()
     st.subheader(
-        "7. Find the Factors Using Classical Mathematics"
+        "6. Find the Factors Using Classical Mathematics"
     )
 
     st.write(
-        "After finding a useful period, we use normal mathematics "
-        "to calculate the factors."
+        "The period validation and GCD calculations are "
+        "performed inside interpret() in shor.py. "
+        "The following results are returned by that function."
     )
 
     if recovered:
 
-        order = int(recovered["order"])
+        order = recovered["order"]
 
         first, second = recovered["factors"]
 
-        # Check that the order can be used for factor recovery
-        if (
-            order > 0
-            and order % 2 == 0
-            and pow(BASE, order, N) == 1
-        ):
+        recovered_outcome = recovered["outcome"]
 
-            midpoint = pow(BASE, order // 2, N)
+        # Find the explanation returned for the successful outcome
+        explanation = next(
+            (
+                item["explanation"]
+                for item in outcomes
+                if item["bits"] == recovered_outcome
+            ),
+            "No explanation available."
+        )
 
-            left_gcd = gcd(midpoint - 1, N)
-            right_gcd = gcd(midpoint + 1, N)
+        st.success(
+            f"A useful period was found: r = {order}"
+        )
 
-            if (
-                left_gcd > 1
-                and right_gcd > 1
-                and left_gcd < N
-                and right_gcd < N
-            ):
+        st.markdown("**GCD Calculation Explanation**")
 
-                st.success(
-                    f"A useful period was found: r = {order}"
-                )
+        st.info(explanation)
 
-                # Step 1
-                st.markdown("**Step 1: Check the period**")
+        st.markdown("**Final Factorization Result**")
 
-                st.write(
-                    "Check whether raising the base number "
-                    "to the period gives a remainder of 1."
-                )
+        col1, col2, col3 = st.columns(3)
 
-                st.latex(
-                    rf"{BASE}^{{{order}}} \bmod {N} = 1"
-                )
+        col1.metric("Found Period (r)", order)
+        col2.metric("First Factor", first)
+        col3.metric("Second Factor", second)
 
-                # Step 2
-                st.markdown("**Step 2: Calculate the half power**")
-
-                st.write(
-                    "Divide the period by 2, then calculate the remainder."
-                )
-
-                st.latex(
-                    rf"{BASE}^{{{order}/2}} \bmod {N} = {midpoint}"
-                )
-
-                # Step 3
-                st.markdown("**Step 3: Calculate the GCD**")
-
-                st.write(
-                    "Use the greatest common divisor (GCD) "
-                    "to find the factors."
-                )
-
-                st.latex(
-                    rf"\gcd({midpoint}-1,{N}) = {left_gcd}"
-                )
-
-                st.latex(
-                    rf"\gcd({midpoint}+1,{N}) = {right_gcd}"
-                )
-
-                # Final Result
-                st.markdown("**Final Result**")
-
-                col1, col2, col3 = st.columns(3)
-
-                col1.metric("Found Order (r)", order)
-                col2.metric("First Factor", first)
-                col3.metric("Second Factor", second)
-
-                st.success(
-                    f"{N} = {first} × {second}"
-                )
-
-            else:
-
-                st.warning(
-                    "The period was found, but it did not produce "
-                    "useful factors. Another base or period may be needed."
-                )
-
-        else:
-
-            st.warning(
-                "The recovered period is not suitable for factor recovery. "
-                "The period must be even and satisfy the period check."
-            )
+        st.success(
+            f"{N} = {first} × {second}"
+        )
 
     else:
 
         st.warning(
             "No useful period was found in this simulation. "
-            "Try running again with more measurements or a different seed."
+            "Try increasing the number of measurements or "
+            "using a different random seed."
         )
 
     # =====================================
-    # Final Explanation
+    # 10. RSA and Post-Quantum Cryptography
     # =====================================
+
     st.divider()
+
     st.subheader("Why Is This Important for RSA?")
 
     col1, col2 = st.columns(2)
@@ -2283,7 +2176,7 @@ def quantum_page():
         st.markdown("**RSA**")
 
         st.write(
-            "RSA security depends on the difficulty of factoring "
+            "RSA security relies on the difficulty of factoring "
             "very large numbers. A sufficiently powerful quantum "
             "computer running Shor's algorithm could threaten RSA."
         )
@@ -2293,15 +2186,17 @@ def quantum_page():
         st.markdown("**Post-Quantum Cryptography**")
 
         st.write(
-            "Post-quantum algorithms such as ML-DSA are designed "
-            "to remain secure against attacks from both classical "
-            "and quantum computers."
+            "Post-quantum cryptographic algorithms are designed "
+            "to resist attacks from both classical and quantum "
+            "computers."
         )
 
     st.info(
-        "This demonstration factors the small number 15. "
-        "It does not break real RSA-2048 encryption."
+        f"This demonstration uses N = {N}. "
+        "It does not break real RSA encryption."
     )
+
+
 
 # ==========================================
 # 6. PROJECT INFORMATION
