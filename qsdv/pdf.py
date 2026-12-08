@@ -1,5 +1,6 @@
 """Run native PDF parsing and comparison in a resource-limited worker."""
 import json
+import logging
 import os
 import subprocess
 import sys
@@ -14,6 +15,8 @@ WORKER = Path(__file__).with_name("pdf_worker.py")
 REPORT_LIMIT = 24 * 1024**2
 WALL_SECONDS = 50
 WORKERS = BoundedSemaphore(1)
+ERROR_DETAIL_LIMIT = 4000
+LOG = logging.getLogger(__name__)
 
 
 def _run(data, limits, candidate=None):
@@ -38,7 +41,7 @@ def _invoke(data, limits, candidate):
             subprocess.run(
                 [sys.executable, "-I", str(WORKER), str(root), str(limits.pages)],
                 stdout=subprocess.DEVNULL,
-                # stderr=subprocess.DEVNULL, change to->
+                # Captured for the server log only; the UI gets a short message.
                 stderr=subprocess.PIPE,
                 timeout=WALL_SECONDS,
                 check=True,
@@ -63,17 +66,21 @@ def _invoke(data, limits, candidate):
         ) from exc
 
     except subprocess.CalledProcessError as exc:
-        detail = (
-            exc.stderr.decode("utf-8", errors="replace")
-            if exc.stderr else "No error details returned."
+        detail = exc.stderr.decode("utf-8", errors="replace").strip() if exc.stderr else ""
+        LOG.error(
+            "PDF worker exited with code %s:\n%s",
+            exc.returncode,
+            detail[-ERROR_DETAIL_LIMIT:] or "No error details returned.",
         )
         raise ProcessingError(
-            f"PDF worker exited with code {exc.returncode}: {detail}"
+            f"The PDF worker stopped unexpectedly (exit code {exc.returncode}). "
+            "Details are in the server log."
         ) from exc
 
     except (OSError, subprocess.SubprocessError, json.JSONDecodeError) as exc:
+        LOG.exception("The PDF worker could not complete.")
         raise ProcessingError(
-            f"The PDF worker could not complete: {exc}"
+            "The PDF worker could not complete. Details are in the server log."
         ) from exc
 
 

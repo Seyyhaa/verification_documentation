@@ -3,29 +3,21 @@ import csv
 import json
 import pandas as pd
 import sqlite3
-import pandas as pd
 import matplotlib.pyplot as plt
 import streamlit as st
 from cryptography.exceptions import UnsupportedAlgorithm
 from math import ceil
-from pathlib import Path
 from . import signatures as sig
 from .keys import KeyStore, state_directory
 from .limits import InputError, Limits, NO_VISIBLE, ProcessingError
 from .originals import Originals, verify_reference
 from .pdf import compare_pdf, inspect_pdf
-from .benchmarks import summarize
+from .benchmarks import RESULTS_DIR, summarize
 from math import gcd
 from .shor import simulate
 
 
-ROOT = Path(__file__).resolve().parents[1]
-
-
 CUSTOM_CSS = """
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stSidebar"],
 [data-testid="stMarkdownContainer"], [data-testid="stMarkdownContainer"] p,
@@ -1530,7 +1522,7 @@ def benchmark_page():
         "Compare the speed and file sizes of different signature algorithms.",
     )
 
-    directory = ROOT / "benchmarks_final"
+    directory = RESULTS_DIR
     raw_file = directory / "signatures.csv"
 
     if not raw_file.exists():
@@ -2571,7 +2563,7 @@ def information_page(store, limits):
 # SIDEBAR
 # ==========================================
 
-def render_sidebar(limits, keys, originals):
+def render_sidebar(limits):
 
     st.sidebar.markdown(
         """
@@ -2600,18 +2592,6 @@ def render_sidebar(limits, keys, originals):
         "Workspace",
         SECTIONS,
         label_visibility="collapsed"
-    )
-
-    all_keys = keys.list()
-
-    trusted_count = sum(
-        1
-        for item in all_keys
-        if item.trusted
-    )
-
-    saved_count = len(
-        originals.list()
     )
 
     return page
@@ -2655,11 +2635,7 @@ def main():
         state_directory()
     )
 
-    page = render_sidebar(
-        limits,
-        keys,
-        originals
-    )
+    page = render_sidebar(limits)
 
     st.markdown(
         f"""

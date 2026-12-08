@@ -33,7 +33,7 @@ Open **http://127.0.0.1:8501**. If a local `.venv` is already prepared, you can 
 .\.venv\Scripts\python.exe -m qsdv.benchmarks --iterations 100 --warmups 5 --pdf-iterations 5
 ```
 
-The benchmark command regenerates the synthetic corpus in memory and writes raw signature and PDF timing CSVs, a summary, and environment metadata to `benchmarks/`. Use `--out <directory>` to keep a second run.
+The benchmark command regenerates the synthetic corpus in memory and writes raw signature and PDF timing CSVs, a summary, and environment metadata to `benchmarks_final/`, the folder **Algorithm Benchmarks** reads. This replaces the results the dashboard shows. Use `--out <directory>` to keep a run separate from them.
 
 ## Local settings
 
@@ -55,5 +55,11 @@ State defaults to `%LOCALAPPDATA%\QuantumSafeVerifier` on Windows and `$XDG_DATA
 - [Two-week roadmap and responsibilities](docs/roadmap.md)
 - [Live demo script and checklist](docs/demo.md)
 - [Presentation outline](docs/presentation.md)
+- [Presentation slides with speaker notes](docs/slides.md)
+- [Full project report](docs/report.md)
 - [Measured results and methodology](benchmarks/README.md)
+
+## AI usage
+
+AI assistance in this project is declared in [AI_USAGE.md](AI_USAGE.md), as the course AI Usage Policy requires. It records the tool, the prompts, and which parts of the code were AI-assisted.
 
