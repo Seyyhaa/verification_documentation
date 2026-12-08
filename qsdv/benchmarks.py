@@ -19,6 +19,9 @@ from .limits import Limits
 from .pdf import compare_pdf, inspect_pdf
 from .samples import CORPUS, measurement_pdf
 
+# Default output folder. The dashboard reads its benchmark results from here.
+RESULTS_DIR = Path(__file__).resolve().parents[1] / "benchmarks_final"
+
 # CSV columns for cryptographic benchmark results.
 # FIELDS = [
 #     "document",
@@ -608,7 +611,7 @@ def main():
     parser.add_argument(
         "--out",
         type=Path,
-        default=Path("benchmarks"),
+        default=RESULTS_DIR,
         help="Folder where benchmark results will be saved."
     )
 

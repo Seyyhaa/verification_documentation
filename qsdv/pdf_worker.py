@@ -95,9 +95,3 @@ def main(root, max_pages):
 
 if __name__ == "__main__":
     main(Path(sys.argv[1]), int(sys.argv[2]))
-""" Fixed the CPU-limit indentation.
-Kept the Windows resource protection.
-Kept Linux memory protection.
-Skipped the unsupported macOS memory-limit call.
-Removed the unreachable old set_soft_limit() code.
-Kept original main() workflow. """

@@ -8,8 +8,6 @@ from math import gcd
 from qiskit import QuantumCircuit, transpile
 from qiskit.circuit.library import QFTGate, UnitaryGate
 from qiskit_aer import AerSimulator
-from qiskit import QuantumCircuit
-from qiskit.circuit.library import UnitaryGate, QFTGate
 
 N, BASE, PHASE_BITS = 15, 2, 4
 
