@@ -5,7 +5,7 @@ import numpy as np
 
 from fractions import Fraction
 from math import gcd
-from qiskit import QuantumCircuit, transpile
+from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister, transpile
 from qiskit.circuit.library import QFTGate, UnitaryGate
 from qiskit_aer import AerSimulator
 
