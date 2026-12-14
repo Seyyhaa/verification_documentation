@@ -6,7 +6,7 @@
 | **Lecturer** | HENG Sovanmonynuth |
 | **Policy followed** | *AI Usage Policy 2026 – Quantum Computing Course*, Section 5 "Writing Code with AI" |
 | **AI tool used** | ChatGPT (OpenAI), version: Sol 6.2 |
-| **Team** | `[INSERT STUDENT NAMES]` |
+| **Team 2** | `Mr. Kruy Seyha, Mr. Leng Menghan, Mr. Prak Pychey, Ms. Soeun Sokvipor, Ms. Ren Sodalin` |
 
 This file declares how the team used AI **for the code** of this project, as Section 5 of the course policy requires.
 
